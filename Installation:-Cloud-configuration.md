@@ -40,13 +40,13 @@ When checked, the P1 dongle will perform a Home Assistant MQTT autodiscovery. Th
 When checked, the P1 dongle will periodically send debug information to the configured MQTT broker, and create a *Utility meter debug* card in Home Assistant. Useful when you want to troubleshoot the P1 dongle. See the Debug information page for more details.
 
 ## EnergieID integration
-EnergieID is a free and open service helping you to organise all your energy data in one place. The P1 dongle has native support for their platform, allowing you to follow up your energy data within the EnergieID website and Android or iOS app. Please see the *EnergieID integration* page for more details.
+[EnergieID](https://www.energieid.be/) is a free and open service helping you to organise all your energy data in one place. The P1 dongle has native support for their platform, allowing you to follow up your energy data within the EnergieID website and Android or iOS app. Please see the *EnergieID integration* page for more details.
 #### Send metering data to EnergieID
 When checked, the P1 dongle will push every meter data update to EnergieID.
 ### Webhook URL
 The webhook URL of your EnergieID profile. Please see the *EnergieID integration* page for more details.
 
-##General settings
-###Throttle data push (sec)
+## General settings
+### Throttle data push (sec)
 If set to a value *X* higher than 0, the P1 dongle will only send meter data updates every *X* seconds.
 If set to 0, the P1 dongle will push every meter data update as they arrive (default: every second).
