@@ -6,9 +6,9 @@ MQTT is a lightweight protocol that transports small messages between devices. T
 >Currently, it's not possible to configure a bespoke topic structure or payload formatting. Please see the *MQTT formatting* page for more information about the default topic structure and payload formatting used. 
 
 #### Use MQTT Client
-When checked, the P1 dongle will push every meter data update to the configured broker
+When checked, the P1 dongle will push every meter data update to the configured MQTT broker.
 #### Broker hostname or IP address
-Set the hostname, IP address or URL of the MQTT broker. The following entries are allowed.
+Set the hostname, IP address or URL of the MQTT broker. The following entries are allowed
 |**Type**|**Example**|**Info**|
 |---|---|---|
 |IP address|10.42.0.1|Local or remote IP address of broker|
@@ -17,7 +17,7 @@ Set the hostname, IP address or URL of the MQTT broker. The following entries ar
 |URL|io.adafruit.com|URL of local or remote broker|
 >When using a hostname, the P1 dongle will attempt a mDNS resolve to find the IP address of the broker on your local network. Depending on the settings of your router, this may or may not work. If not, use the IP address of your local broker.
 #### Broker hostname or IP address
-Set port number of the MQTT broker. Standard values are
+Set the port number of the MQTT broker. Standard values are
 |Port|Info|
 |---|---|
 |1883|Plaintext connections (insecure when not local)|
@@ -36,3 +36,17 @@ Username to be used while authenticating (only used if MQTT auth is checked).
 Password to be used while authenticating (only used if MQTT auth is checked).
 #### Use Home Assistant MQTT discovery
 When checked, the P1 dongle will perform a Home Assistant MQTT autodiscovery. This will automatically create a *Utility meter* card and associated sensors in the MQTT integration panel, which you can then add to your dashboard. See the Home Assistant support page for more details.
+#### Send debug info
+When checked, the P1 dongle will periodically send debug information to the configured MQTT broker, and create a *Utility meter debug* card in Home Assistant. Useful when you want to troubleshoot the P1 dongle. See the Debug information page for more details.
+
+##EnergieID integration
+EnergieID is a free and open service helping you to organise all your energy data in one place. The P1 dongle has native support for their platform, allowing you to follow up your energy data within the EnergieID website and Android or iOS app. Please see the *EnergieID integration* page for more details.
+#### Send metering data to EnergieID
+When checked, the P1 dongle will push every meter data update to EnergieID.
+### Webhook URL
+The webhook URL of your EnergieID profile. Please see the *EnergieID integration* page for more details.
+
+##General settings
+###Throttle data push (sec)
+If set to a value *X* higher than 0, the P1 dongle will only send meter data updates every *X* seconds.
+If set to 0, the P1 dongle will push every meter data update as they arrive (default: every second).
