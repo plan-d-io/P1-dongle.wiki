@@ -19,5 +19,19 @@ Set the hostname, IP address or URL of the MQTT broker. The following entries ar
 #### Broker hostname or IP address
 Set port number of the MQTT broker. Standard values are
 |Port|Info|
+|---|---|
 |1883|Plaintext connections (insecure when not local)|
 |8883|Encrypted TLS connections|
+#### Use TLS (SSL)
+When checked, the P1 dongle will use a secure, encrypted channel to the MQTT broker (MQTT over TLS).
+>Make sure your broker accepts TLS connections, and that you have set the correct port. Otherwise, the P1 dongle will hang for some time while trying to negotiate the secure channel, and no data will ever be transferred.
+>TLS is **strongly** recommended when using a remote broker, but not recommended when using a local broker.
+#### Client ID
+The name the P1 dongle will use to identify itself with the MQTT broker. Defaults to the unique P1 dongle ID.
+#### Use MQTT auth (optional)
+When checked, the P1 dongle will authenticate itself with the MQTT broker.
+#### Client username
+Username to be used while authenticating (only used if MQTT auth is checked).
+#### Client password
+Password to be used while authenticating (only used if MQTT auth is checked).
+#### Use Home Assistant MQTT discovery
