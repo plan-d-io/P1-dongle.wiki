@@ -15,7 +15,7 @@ Set the hostname, IP address or URL of the MQTT broker. The following entries ar
 |hostname|homeserver|hostname of broker on **local** network|
 |mDNS hostname|homeserver.local|mDNS hostname of broker on **local** network|
 |URL|io.adafruit.com|URL of local or remote broker|
->When using a hostname, the P1 dongle will try a mDNS resolve to find the IP address of the broker on your local network. Depending on the settings of your router, this may or may not work. If not, use the IP address of your local broker.
+>When using a hostname, the P1 dongle will attempt a mDNS resolve to find the IP address of the broker on your local network. Depending on the settings of your router, this may or may not work. If not, use the IP address of your local broker.
 #### Broker hostname or IP address
 Set port number of the MQTT broker. Standard values are
 |Port|Info|
@@ -35,3 +35,4 @@ Username to be used while authenticating (only used if MQTT auth is checked).
 #### Client password
 Password to be used while authenticating (only used if MQTT auth is checked).
 #### Use Home Assistant MQTT discovery
+When checked, the P1 dongle will perform a Home Assistant MQTT autodiscovery. This will automatically create a *Utility meter* card and associated sensors in the MQTT integration panel, which you can then add to your dashboard. See the Home Assistant support page for more details.
