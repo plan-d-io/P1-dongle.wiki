@@ -25,4 +25,26 @@ The default request line behaviour may or may not play well with the other dongl
 - External  
     The P1 dongle waits for the other dongle to assert the request line, triggering a data telegram. Use this setting if the other dongle malfunctions under the Continuous setting. The update rate of the data may be impacted.
 - Interval  
-    The P1 dongle raises the request line every _x_ seconds, with _x_ being the value set in the _Trigger interval (sec)_ field. This might be a middle ground between _Continuos_ and _External_.
+    The P1 dongle raises the request line every _x_ seconds, with _x_ being the value set in the _Trigger interval (sec)_ field. This might be a middle ground between _Continuous_ and _External_.
+
+Depending on the other dongle, you might need to experiment with these settings.
+
+## Power consumption
+The P1 port supplies a maximum continuous current of 250mA and a peak current of 300mA. (Note: this power is provided free of charge). The P1 dongle uses 170mA when idle, with bursts up to 250mA when transmitting a telegram.
+
+If the other dongle is also powered by the P1 port and depending on its power consumption, this might cause one or both of the dongles to _brown out_, meaning unexpected behaviour (reset, hanging, ...) due to a power shortage. In that case, you need to supply one of the dongles power from an external source. We recommend to first read the manual of the other dongle to find out if you can supply it external power. If not, please read below how to provide the P1 dongle with external power.
+
+### Powering the P1 dongle externally
+The P1 dongle can be powered externally through its USB-C connector. You will need a power supply with a USB-C connector capable of supplying at least 250mA continuously.
+
+**Before connecting the external power source to the P1 dongle** you need to perform a modification to the P1 dongle hardware. Disconnect it from the meter and place it on a flat, stable surface. Remove the microcontroller by lifting it upwards. Remove the cap covering the circuit board by pressing on both sides of the cap, releasing the inner locks and lifting the cap upwards. You now have full access to the circuit board.
+
+Locate the two holes in the middle of the circuit board indicated by two white triangles. The triangles point to a circuit trace connecting the power supply from the digital meter to the microcontroller. You need to cut this trace with a Stanley knife or other sharp object. Just press and move the knife over the trace between the two holes a couple of times until you have made a visible carve. The trace is only 0.2mm thick.
+
+This trace needs to be cut because otherwise the external USB-C power supply might cause an issue with the P1 port power supply, damaging the P1 dongle (and possibly the other dongle).
+
+Place the cap and the microcontroller back on the unit. Connect the unit back to the digital meter (or splitter). **Respect the polarity of the connection!** The 5V connection (blue cable in the pre-assembled kit) needs to go right (top view).
+
+Connect the USB-C power supply to the P1 dongle. It should now boot like before.
+
+If you ever want to power the P1 dongle from the P1 port again, solder a wire bridge between the two holes in the centre of the circuit board.
