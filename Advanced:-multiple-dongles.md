@@ -21,7 +21,7 @@ The digital meter only transmits a data telegram if its request line is asserted
 
 The default request line behaviour may or may not play well with the other dongle(s). For that reason, you can configure how the P1 dongle uses the request line on the _Configure digital meter page_, section _Triggering_.
 - Continuous    
-    Default behaviour: the P1 dongle keeps the request line high to trigger a data telegram every second
+    Default behaviour: the P1 dongle keeps the request line high to trigger a data telegram every second.
 - External  
     The P1 dongle waits for the other dongle to assert the request line, triggering a data telegram. Use this setting if the other dongle malfunctions under the Continuous setting. The update rate of the data may be impacted.
 - Interval  
