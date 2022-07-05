@@ -11,7 +11,7 @@ If you buy a splitter and cable, **please make sure they are both RJ12 6p6c!** M
 
 ![RJ11 vs RJ12 contact configuration](https://instrumentic.info/img/RJ11-vs-RJ12-mg.jpg)
 
-The P1 port uses all 6 contacts. Telephones (the main use for these splitters) only use 4 contacts, so that's why most splitters you will encounter will be 6pc4. **A RJ11 6p4c splitter and cable will not work!**
+The P1 port uses all 6 contacts. Telephones (the main use for these splitters) only use 4 contacts, so that's why most splitters you will encounter will be 6p4c. **A RJ11 6p4c splitter and cable will not work!**
 
 ### Using the downstream port
 Some dongles have a downstream or slave port, which passes the P1 data telegram through. You can connect the P1 dongle to this port and it will assume it is connected to the digital meter directly. However there are some points to pay attention to (read below).
