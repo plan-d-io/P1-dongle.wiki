@@ -2,7 +2,7 @@ The P1 dongle is a open-source software and hardware project allowing anyone to 
 
 # Build instructions
 This section contain the instructions on how to assemble the P1 dongle and load the firmware on it. There are different options available.
-- Building from scratch
+- Building from scratch  
     *_The die-hard maker is always looking for ways to repurpose those components they have lying around_
 - Using the recommended hardware
 
