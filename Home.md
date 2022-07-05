@@ -16,8 +16,8 @@ How to connect the dongle to the P1 port and get the data to the local network o
 - Preparing your digital meter (READ FIRST)
 - Connecting the dongle
 - Basic configuration  
-    -- Wifi configuration
-    -- Cloud configuration
+    * Wifi configuration
+    * Cloud configuration
     -- Dongle configuration
     -- Digital meter configuration
     -- External IO
