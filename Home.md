@@ -13,4 +13,19 @@ _Buy the recommended components and heat up your soldering iron_
 _Same as above, but includes a custom PCB_
 - Using a pre-assembled unit
 
-_The "no fun" version: absolutely no soldering of firmware flashing required_
+_The "no fun" version: absolutely no soldering or firmware flashing required_
+
+# Basic installation
+How to connect the dongle to the P1 port and get the data to the local network or internet.
+- Preparing your digital meter (READ FIRST)
+- Connecting the dongle
+- Basic configuration
+-- Wifi configuration
+-- Cloud configuration
+-- Dongle configuration
+-- Digital meter configuration
+-- External IO
+
+# Advanced
+Topics not covered above
+- Using the P1 dongle together with another dongle
