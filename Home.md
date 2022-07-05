@@ -6,8 +6,11 @@ This section contain the instructions on how to assemble the P1 dongle and load 
 
 _The die-hard maker is always looking for ways to repurpose those components they have lying around_
 - Using the recommended hardware
+
 _Buy the recommended components and heat up your soldering iron_
 - Using the DIY assembly kit
+
 _Same as above, but includes a custom PCB_
 - Using a pre-assembled unit
+
 _The "no fun" version: absolutely no soldering of firmware flashing required_
