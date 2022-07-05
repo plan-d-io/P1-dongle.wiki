@@ -1,8 +1,8 @@
-It is possible to share the P1 port of the digital meter between the P1 dongle and other dongles (e.g. from your EV home charger). There are however some points to pay attention to.
-
-There are two ways to share the P1 port between dongles:
+It is possible to share the P1 port of the digital meter between the P1 dongle and other dongles (e.g. from your EV home charger). There are two ways to share the P1 port between dongles:
 - Using a RJ12 splitter
 - Using the downstream/slave port on the other dongle (if present)
+
+Every method has some points to pay attention to (read below).
 
 ### Using a splitter
 This method works independently of the type of other dongle. You will need a RJ12 splitter and cable. 
