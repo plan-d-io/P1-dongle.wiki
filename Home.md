@@ -15,7 +15,7 @@ _The "no fun" version: absolutely no soldering or firmware flashing required_
 How to connect the dongle to the P1 port and get the data to the local network or internet.
 - Preparing your digital meter (READ FIRST)
 - Connecting the dongle
-- Basic configuration
+- Basic configuration  
     -- Wifi configuration
     -- Cloud configuration
     -- Dongle configuration
