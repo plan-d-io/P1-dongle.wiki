@@ -12,7 +12,7 @@ _Same as above, but includes a custom PCB_
 _The "no fun" version: absolutely no soldering or firmware flashing required_
 
 # Basic installation
-How to connect the dongle to the P1 port and get the data to the local network or internet.
+How to connect the dongle to the P1 port and get the metering data to the local network or internet.
 - Preparing your digital meter (READ FIRST)
 - Connecting the dongle
 - Basic configuration  
