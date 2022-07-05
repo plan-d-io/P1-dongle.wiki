@@ -17,7 +17,7 @@ How to connect the dongle to the P1 port and get the metering data to the local 
 - Connecting the dongle
 - Basic configuration  
     * Wifi configuration
-    * Cloud configuration
+    * [Cloud configuration](https://github.com/plan-d-io/P1-dongle/wiki/Installation:-Cloud-configuration)
     * Dongle configuration
     * Digital meter configuration
     * External IO
