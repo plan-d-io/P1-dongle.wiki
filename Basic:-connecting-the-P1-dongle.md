@@ -19,3 +19,5 @@ Open the yellow cover in the lower left corner of the digital meter. Plug the ot
 *The left port is the S1 port and is not used by the dongle.*
 
 The dongle is now connected to the meter and is starting up. The LED should go from red to green.
+
+**Next:** [Basic configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-configuration)
