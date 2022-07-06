@@ -25,4 +25,4 @@ How to connect the dongle to the P1 port and get the metering data to the local 
 # Advanced
 Topics not covered above
 - Resetting the P1 dongle
-- Using the P1 dongle together with another dongle
+- [Using the P1 dongle together with another dongle](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles)
