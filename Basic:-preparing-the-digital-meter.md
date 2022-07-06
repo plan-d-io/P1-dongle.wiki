@@ -19,3 +19,5 @@ The P1 data port is not enabled by default. You might have to unlock it on your 
 9. Wait until the text changes from `Poort openen...` to `Poort open`. This may take some time.
 
 Once the P1-port has been opened, which can take up to a day or more, the P1-dongle can be connected.
+
+**Next:** [Connecting the dongle](The P1 dongle only forwards data received from the P1 port.)
