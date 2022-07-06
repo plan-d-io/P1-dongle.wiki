@@ -1,4 +1,4 @@
-# Cloud configuration
+**Previous:** [Basic configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-configuration)
 This menu allows you to setup data integrations with both local and remote (cloud) servers and services.
 
 ## MQTT configuration
