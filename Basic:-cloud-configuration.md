@@ -3,7 +3,8 @@
 This menu allows you to setup data integrations with both local and remote (cloud) servers and services. Please make sure you know the configuration details of your Home Assistant installation or local or remote MQTT broker.
 
 ## MQTT configuration
-MQTT is a lightweight protocol that transports small messages between devices. The P1 dongle can act as a MQTT client, to both local or remote brokers, using a plaintext or encrypted (TLS) channel. In this section you can configure the MQTT settings.
+MQTT is a lightweight protocol that transports small messages between devices. The P1 dongle can act as a MQTT client, to both local or remote brokers, using a plaintext or encrypted (TLS) channel. In this section you can configure the MQTT settings. 
+If you are running Home Assistant, the broker is running on the same IP as your Home Assistant.  
 >Currently, it's not possible to configure a bespoke topic structure or payload formatting. Please see the *MQTT formatting* page for more information about the default topic structure and payload formatting used. 
 
 #### Use MQTT Client
