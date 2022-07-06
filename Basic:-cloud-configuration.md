@@ -5,7 +5,7 @@ This menu allows you to setup data integrations with both local and remote (clou
 ## MQTT configuration
 MQTT is a lightweight protocol that transports small messages between devices. The P1 dongle can act as a MQTT client, to both local or remote brokers, using a plaintext or encrypted (TLS) channel. In this section you can configure the MQTT settings. 
 
-The P1 dongle uses the MQTT integration of Home Assistant. If you want to use the P1 dongle together with Home Assistant, make sure the MQTT service (mosquitto) is running on Home Assistant, and configure the P1 dongle MQTT settings to point to the IP of your Home Assistant.  
+The P1 dongle uses the MQTT integration of Home Assistant. If you want to use the P1 dongle together with Home Assistant, make sure the MQTT broker (mosquitto) is running on Home Assistant, and configure the P1 dongle MQTT settings to point to the IP of your Home Assistant.  
 
 >Currently, it's not possible to configure a bespoke topic structure or payload formatting. Please see the *MQTT formatting* page for more information about the default topic structure and payload formatting used. 
 
