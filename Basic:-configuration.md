@@ -2,7 +2,8 @@ Once the P1 port is opened and the P1-dongle is connected, its LED should start 
 
 The dongle can now be configured through its web interface. Use a smartphone, tablet or laptop and scan for wifi networks. You should see a network named `COFY`, followed by a bunch of letters and number, e.g. `COFY33DC`. Connect to this network. 
 
->You might receive an error that this network has no intenect connectivity, make sure your device still connects to this network.
+>You might receive an error that this network has no internet connectivity, make sure your device still connects to this network.  
+>When using a smartphone, it's recommended to turn off the mobile connection. When using a laptop, make sure it's not connected to a wired network.
 
 After connecting, the configuration webpage should open automatically. If this is not the case, open a browser and surf to `http://192.168.4.1`. 
 
