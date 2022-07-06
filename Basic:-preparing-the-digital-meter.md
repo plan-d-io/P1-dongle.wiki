@@ -20,4 +20,4 @@ The P1 data port is not enabled by default. You might have to unlock it on your 
 
 Once the P1-port has been opened, which can take up to a day or more, the P1-dongle can be connected.
 
-**Next:** [Connecting the dongle](The P1 dongle only forwards data received from the P1 port.)
+**Next:** [Connecting the dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-connecting-the-P1-dongle)
