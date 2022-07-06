@@ -13,6 +13,8 @@ The splash page allows you to view the real-time data from your digital meter, a
 
 ![p1cookie1.png](https://docs.cofybox.io/p1cookie1.png)
 
-Please make a note of the wifi networks' name. If your local network supports mDNS, you can use this to access the web interface after connecting the P1 dongle to the network. E.g. if the wifi network is called `COFY33DC`, you will find the web interface at `http://cofy33dc.local`.
+Please make a note of the wifi networks' name. If your local network supports mDNS, you can use this to access the web interface after connecting the P1 dongle to the network. E.g. if the wifi network is called `COFY33DC`, you will find the web interface at `http://cofy33dc.local`.  
 
-It is recommended to configure the cloud settings before the wifi settings. After saving the settings and rebooting, the dongle will exit access point mode and connect to your wifi network instead. If the cloud settings are not configured, you will need to find
+It is recommended to configure the cloud settings before the wifi settings. After saving the settings and rebooting, the dongle will exit access point mode and connect to your wifi network instead. If the cloud settings are not configured and your network does not support mDNS, you will need to find the P1 dongles' IP address in the client table of your network router in order to access the web interface again.
+
+**Next:** [Cloud configuration](https://github.com/plan-d-io/P1-dongle/wiki/Installation:-cloud-configuration)
