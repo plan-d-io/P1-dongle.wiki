@@ -39,7 +39,7 @@ Username to be used while authenticating (only used if MQTT auth is checked).
 #### Client password (optional)
 Password to be used while authenticating (only used if MQTT auth is checked).
 #### Use Home Assistant MQTT discovery
-When checked, the P1 dongle will perform a Home Assistant MQTT autodiscovery. This will automatically create a *Utility meter* card and associated sensors in the MQTT integration panel, which you can then add to your dashboard. See the Home Assistant support page for more details.
+When checked, the P1 dongle will perform a Home Assistant MQTT autodiscovery. This will automatically create a *Utility meter* card and associated sensors in the MQTT integration panel of Home Assistant, which you can then add to your dashboard. See the Home Assistant support page for more details.
 #### Send debug info (optional)
 When checked, the P1 dongle will periodically send debug information to the configured MQTT broker, and create a *Utility meter debug* card in Home Assistant. Useful when you want to troubleshoot the P1 dongle. See the Debug information page for more details.
 
