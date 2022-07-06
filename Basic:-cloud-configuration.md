@@ -30,17 +30,17 @@ Set the port number of the MQTT broker. Standard values are
 When checked, the P1 dongle will use a secure, encrypted channel to the MQTT broker (MQTT over TLS).
 >Make sure your broker accepts TLS connections, and that you have set the correct port. Otherwise, the P1 dongle will hang for some time while trying to negotiate the secure channel, and no data will ever be transferred.
 >TLS is **strongly** recommended when using a remote broker, but not recommended when using a local broker.
-#### Client ID
+#### Client ID (optional)
 The name the P1 dongle will use to identify itself with the MQTT broker. Defaults to the unique P1 dongle ID.
 #### Use MQTT auth (optional)
 When checked, the P1 dongle will authenticate itself with the MQTT broker.
-#### Client username
+#### Client username (optional)
 Username to be used while authenticating (only used if MQTT auth is checked).
-#### Client password
+#### Client password (optional)
 Password to be used while authenticating (only used if MQTT auth is checked).
 #### Use Home Assistant MQTT discovery
 When checked, the P1 dongle will perform a Home Assistant MQTT autodiscovery. This will automatically create a *Utility meter* card and associated sensors in the MQTT integration panel, which you can then add to your dashboard. See the Home Assistant support page for more details.
-#### Send debug info
+#### Send debug info (optional)
 When checked, the P1 dongle will periodically send debug information to the configured MQTT broker, and create a *Utility meter debug* card in Home Assistant. Useful when you want to troubleshoot the P1 dongle. See the Debug information page for more details.
 
 ## EnergieID integration
