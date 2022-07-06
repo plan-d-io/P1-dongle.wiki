@@ -1,5 +1,5 @@
 ### Attaching the P1-dongle to the P1-port
->The following instructions assume you are using the recommended hardware
+>The following instructions assume you are using the recommended hardware  
 >For DIY builds, please read the [P1 companion standard](https://www.netbeheernederland.nl/_upload/Files/Slimme_meter_15_a727fce1f1.pdf)
 
 Insert the black end of the RJ-12 to DuPont adapter cable into the dongle, **ensuring the blue cable is at the right side of the dongle** when viewed from above.
