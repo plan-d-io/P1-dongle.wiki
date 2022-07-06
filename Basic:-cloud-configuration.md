@@ -24,7 +24,7 @@ Set the hostname, IP address or URL of the MQTT broker. The following entries ar
 Set the port number of the MQTT broker. Standard values are
 |Port|Info|
 |---|---|
-|1883|Plaintext connections (insecure when not local)|
+|1883|Plaintext connections (for use on local network)|
 |8883|Encrypted TLS connections|
 #### Use TLS (SSL)
 When checked, the P1 dongle will use a secure, encrypted channel to the MQTT broker (MQTT over TLS).
