@@ -1,3 +1,5 @@
+**Previous:** [Preparing the digital meter](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-preparing-the-digital-meter)
+
 ### Attaching the P1-dongle to the P1-port
 >The following instructions assume you are using the recommended hardware  
 >For DIY builds, please read the [P1 companion standard](https://www.netbeheernederland.nl/_upload/Files/Slimme_meter_15_a727fce1f1.pdf)
