@@ -13,8 +13,8 @@ _The "no fun" version: absolutely no soldering or firmware flashing required_
 
 # Basic installation
 How to connect the dongle to the P1 port and get the metering data to the local network or internet.
-- Preparing your digital meter (READ FIRST)
-- Connecting the dongle
+- [Preparing your digital meter (READ FIRST)](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-preparing-the-digital-meter)
+- [Connecting the dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-connecting-the-P1-dongle)
 - Basic configuration  
     * Wifi configuration
     * [Cloud configuration](https://github.com/plan-d-io/P1-dongle/wiki/Installation:-Cloud-configuration)
