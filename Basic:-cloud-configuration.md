@@ -54,3 +54,8 @@ The webhook URL of your EnergieID profile. Please see the *EnergieID integration
 ### Throttle data push (sec)
 If set to a value *X* higher than 0, the P1 dongle will only send meter data updates every *X* seconds.
 If set to 0, the P1 dongle will push every meter data update as they arrive (default: every second).
+
+## Saving the configuration
+Save the configuration by clicking on the green `Submit query` button. A green info message indicating the settings have been saved should appear.
+
+Please note settings are only applied after a reboot. However it is first recommended to configure the wifi network settings.
