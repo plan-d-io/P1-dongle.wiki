@@ -4,4 +4,4 @@ The digital meter dongle will allow you to connect up to two digital pulse input
 
 Currently, this feature is not yet implemented.
 
-**Home** [Home](https://github.com/plan-d-io/P1-dongle/wiki)
+**[Back home](https://github.com/plan-d-io/P1-dongle/wiki)**
