@@ -49,7 +49,7 @@ When checked, the P1 dongle will periodically send debug information to the conf
 [EnergieID](https://www.energieid.be/) is a free and open service helping you to organise all your energy data in one place. The P1 dongle has native support for their platform, allowing you to follow up your energy data within the EnergieID website and Android or iOS app. Please see the *EnergieID integration* page for more details.
 #### Send metering data to EnergieID
 When checked, the P1 dongle will push every meter data update to EnergieID.
-### Webhook URL
+#### Webhook URL
 The webhook URL of your EnergieID profile. Please see the *EnergieID integration* page for more details.
 
 ## General settings
