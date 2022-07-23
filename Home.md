@@ -24,7 +24,7 @@ How to connect the dongle to the P1 port and get the metering data to the local 
     * [(Optional) Digital meter configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-digital-meter-configuration)
     * [(Optional) External IO](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-external-io-configuration)
 - [LED signals](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-LED-signals)
-- Resetting the P1 dongle
+- [Rebooting/resetting the P1 dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-resetting-the-P1-dongle)
 # Advanced
 Topics not covered above
 - [Using the P1 dongle together with another dongle](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles)
