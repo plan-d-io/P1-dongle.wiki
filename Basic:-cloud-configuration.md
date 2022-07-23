@@ -60,4 +60,8 @@ If set to 0, the P1 dongle will push every meter data update as they arrive (def
 ## Saving the configuration
 Save the configuration by clicking on the green `Submit query` button. A green info message indicating the settings have been saved should appear.
 
-Please note settings are only applied after a reboot. However it is first recommended to configure the wifi network settings.
+Please note settings are only applied after a reboot. You can trigger a reboot by pressing the `Restart` button on the main page. 
+
+If you have configured the wifi and cloud settings, you should be good to go. The rest of the settings are optional.
+
+**Next:** [Dongle configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-dongle-configuration)
