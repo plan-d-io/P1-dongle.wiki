@@ -11,7 +11,7 @@ _Buy the recommended components and heat up your soldering iron_
 - Using the DIY assembly kit  
 _Same as above, but includes a custom PCB_  
 - Using a pre-assembled unit  
-_The "no fun" version: absolutely no soldering or firmware flashing required_
+_Absolutely no soldering or firmware flashing involved. Also: no fun involved_
 
 # Basic installation
 How to connect the dongle to the P1 port and get the metering data to the local network or internet.
