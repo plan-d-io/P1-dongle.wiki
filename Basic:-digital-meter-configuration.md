@@ -11,3 +11,5 @@ The digital meter tracks energy consumption and injection by tariff period (e.g.
 
 ## Triggering
 The digital meter only transmits data to the dongle when requested (triggered) to do so by the dongle. This setting allows you to change the default behaviour (continuous triggering, resulting in new data every second). Please see [using the digital meter with multiple dongles](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles) for more information.
+
+**Next:** [External IO configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-external-io-configuration)
