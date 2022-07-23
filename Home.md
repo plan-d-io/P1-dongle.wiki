@@ -13,7 +13,7 @@ _Same as above, but includes a custom PCB_
 - Using a pre-assembled unit  
 _Absolutely no soldering or firmware flashing involved. Also: no fun involved_
 
-# Basic installation
+# Basic installation and usage
 How to connect the dongle to the P1 port and get the metering data to the local network or internet.
 - [Preparing your digital meter (READ FIRST)](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-preparing-the-digital-meter)
 - [Connecting the dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-connecting-the-P1-dongle)
