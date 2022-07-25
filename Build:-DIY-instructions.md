@@ -27,5 +27,9 @@ The above components can be bought at several online retailers.
 The ATOMIC DIY Proto kit is nice because it comes with a neat enclosure and fitting perfboard on which you can solder the circuit. The bundled connector only has 4 pins, but this is actually more than you need as you can combine the P1-port pins 1 (`+5V`) and 2 (`Data request`), and pins 3 (`Data ground`) and 6 (`Power ground`).
 
 ## Using the DIY assembly kit
-###COMING SOON
+### COMING SOON  
 If you don't want to bother with soldering components and wires on a piece of perfboard, you can also order a complete DIY kit consisting out of a ATOM Lite microcontroller and ATOMIC DIY Proto kit bundled with the components to build the level shifter and a custom PCB to solder them on.
+
+The custom PCB features through-hole components, so it can be easily soldered even with basic soldering experience. 
+
+Because of the size of the through-hole components, the custom PCB does not feature an optocoupler. In stead, the P1 ports `Data request` pin is tied to the `+5V` line resulting in the digital meter sending a data telegram every second.
