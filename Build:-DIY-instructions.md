@@ -16,7 +16,7 @@ The P1 port only sends out a data telegram when pin 2 (`Data request`) is assert
 The optocoupler must **source at least 4mA** and maximum 10mA into pin 2 of the P1 port in order for the data telegram to be triggered. This can be achieved with a common PC817 optocoupler and the right current limiting resistors, although our production version of the P1 dongle uses a (SMD).
 
 ## Using the recommended hardware
-If you need to buy a ESP32 anyway, you can just as good buy the hardware we use to build pre-assembled versions. We use the [M5Stack ATOM)(https://m5stack.com/) line, which is an ecosystem of prototyping modules based around a ESP32 Pico D4 microcontroller.
+If you need to buy a ESP32 anyway, you can just as good buy the hardware we use to build pre-assembled versions. We use the [M5Stack ATOM](https://m5stack.com/) line, which is an ecosystem of prototyping modules based around a ESP32 Pico D4 microcontroller.
 
 You will need a:
 - [ATOM Lite microcontroller unit](https://shop.m5stack.com/products/atom-lite-esp32-development-kit)
