@@ -2,7 +2,7 @@ The P1 dongle is basically a ESP32 Pico D4 microcontroller with a small level sh
 
 
 ## Building from scratch
-If you happen to have a ESP32 Pico D4 lying around, you can easily build the P1-dongle yourself. There are multiple ways to realise the 5V-to-3.3V level shifter and inverter. Ours is based around a basic NPN transistor like the BC547 or 2N3904, a staple in most electronic home labs, and 3 resistors. A schematic is shown below.
+If you happen to have a ESP32 Pico D4 lying around, you can easily build the P1-dongle yourself. There are multiple ways to realise the 5V-to-3.3V level shifter and inverter. Ours is based around a basic NPN transistor like the BC547 or 2N3904, a staple in most electronic home labs, and 3 resistors. The schematic is shown below.
 
 The P1 port is transmit-only. We use ESP32 pin 21 as the receiving pin, but you can use any pin you like provided you change the pin number in the `HWSERIAL.begin` line in the `setup()` part of the code and recompile it.
 
