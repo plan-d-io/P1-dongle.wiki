@@ -14,7 +14,7 @@ _Buy the recommended components and heat up your soldering iron_
 - [Using the DIY assembly kit](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#using-the-diy-assembly-kit)  
 _Same as above, but includes a custom PCB_  
 - [Manufacturing your own PCBs](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#manufacturing-your-own-custom-pcb)  
-_The design files of the P1 dongle are open source_  
+_The design files of the P1-dongle are provided open source_  
 - Flashing instructions
 ### Using a pre-assembled unit  
 _Absolutely no soldering or firmware flashing involved. Also: no fun involved_
