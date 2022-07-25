@@ -12,7 +12,7 @@ E.g. the value of the `active power consumption` measurement is sent to `data/de
 If you run mosquitto as MQTT broker on your server, you can scan the topics with the command `mosquitto_sub -v -t data/devices/utility_meter/#`.
 
 ### MQTT payload format
-Measurement values are sent as JSON encoded MQTT payloads. The COFY payload format is meant to be entirely self-encapsulated, meaning the type of measurement can be inferred entirely from the payload without having to know the MQTT topic where the payload was delivered to. This is useful in cases where the MQTT messages are forwarded over other channels, e.g. an HTTP API.
+Measurement values are sent as JSON encoded MQTT payloads. The COFY payload format is meant to be entirely self-contained, meaning the type of measurement can be inferred entirely from the payload without having to know the MQTT topic where the payload was delivered to. This is useful in cases where the MQTT messages are forwarded over other channels, e.g. an HTTP API.
 
 Example of the `active power consumption` measurement (which is sent to `data/devices/utility_meter/active_power_consumption`):
 ```
