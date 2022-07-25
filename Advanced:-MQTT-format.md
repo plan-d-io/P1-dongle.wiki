@@ -3,7 +3,7 @@ The P1-dongle is mainly meant as a P1-telegram-to-mqtt forwarder. Each measureme
 ### MQTT topic structure
 The MQTT topic structure is  
 
-    `data/devices/utility_meter/[MEASUREMENT]`  
+    data/devices/utility_meter/[MEASUREMENT]  
 
 with `[MEASUREMENT]` being the name of the measurement. 
 
