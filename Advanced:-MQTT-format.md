@@ -12,6 +12,7 @@ If you run mosquitto as MQTT broker on your server, you can scan the topics with
 ```
 {  
 	"entity": "utility_meter",  
+	"sensorId": "utility_meter.active_power_consumption",  
 	"metric": "GridElectricityPower",  
 	"metricKind": "gauge",  
 	"unit": "kW",  
