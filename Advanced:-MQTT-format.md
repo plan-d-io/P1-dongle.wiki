@@ -1,7 +1,7 @@
 The P1-dongle is mainly meant as a P1-telegram-to-mqtt forwarder. Each measurement value that is extracted from the meter telegram (see: [digital meter configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-digital-meter-configuration)) is sent to its respective MQTT topic as a JSON encoded payload. The MQTT topic structure and payload format is in the Community Flexbility (COFY) format developed for the [COFY-box](https://www.cofybox.io/en/).
 
 ### MQTT topic structure
-The MQTT topic structure is 
+The MQTT topic structure is  
     `data/devices/utility_meter/[MEASUREMENT]`  
 with `[MEASUREMENT]` being the name of the measurement. 
 
