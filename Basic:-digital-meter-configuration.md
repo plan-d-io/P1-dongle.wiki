@@ -5,6 +5,8 @@ By default, the dongle only extracts the most useful data from the digital meter
 ## Data points
 Select the digital meter data points to extract. Please note that some data points might not be available (e.g. if your home has a single-phase connection or no gas meter).
 
+![meterconfig.PNG]
+
 The digital meter tracks energy consumption and injection by tariff period (e.g. peak hours and silent hours). If multiple tariff periods are used, the dongle will automatically sum these into one total energy consumption resp. injection sensor.
 
 >`Text message` is a feature currently unused by the DSO which allows them to send short information messages through the digital meter.
