@@ -9,7 +9,8 @@ If you run mosquitto as MQTT broker on your server, you can scan the topics with
 
 ### MQTT payload format
 
-```{  
+```
+{  
 	"entity": "utility_meter",  
 	"metric": "GridElectricityPower",  
 	"metricKind": "gauge",  
