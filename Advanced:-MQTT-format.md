@@ -41,5 +41,7 @@ A description of the JSON fields is shown below. Some fields are COFY-applicatio
 
 #### Timestamps
 Every P1 data telegram contains a timestamp of the internal meter clock of when the telegram was transmitted. By default, the P1-dongle uses this internal timestamp for the `timestamp` field in the MQTT payload.  
+
 In some cases however, the P1 data telegram contains _timestamped measurement values_. These are measurement values followed by a timestamp that can be different from the internal meter time. If the measurement is timestamped, the P1-dongle will use this timestamp for the `timestamp` field.  
+
 Measurement values are timestamped if they originate from other meters, e.g. the natural gas meter or water meter. In that case the digital meter acts only as a gateway. Because these external meters are battery powered, they only send new readings every now and then (e.g. the Fluvius natural gas meter updates every 15 minutes). The P1 data telegram contains the value last received by the digital meter, together with the timestamp it was received on.
