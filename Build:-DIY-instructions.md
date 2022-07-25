@@ -4,6 +4,8 @@ The P1 dongle is basically a ESP32 Pico D4 microcontroller with a small level sh
 ## Building from scratch
 If you happen to have a ESP32 Pico D4 lying around, you can easily build the P1-dongle yourself. There are multiple ways to realise the 5V-to-3.3V level shifter and inverter. Ours is based around a basic NPN transistor like the BC547 or 2N3904, a staple in most electronic home labs, and 3 resistors. The schematic is shown below.
 
+![](images/base_schematic.PNG)
+
 The P1 port is transmit-only. We use ESP32 pin 21 as the receiving pin, but you can use any pin you like provided you change the pin number in the `HWSERIAL.begin` line in the `setup()` part of the code and recompile it.
 
 The P1 port provides up to 250mA power between pin 1 (`+5V`) and pin 6 (`Power ground`). You can use this to power the ESP32 by connecting it to its 5V input pin. Note we place a low-drop Schottky diode on the 5V input to protect the ESP32 against accidental reverse polarisation, but this is completely optional.
@@ -12,6 +14,8 @@ If you want to learn more about the physical aspects of the P1-port and the DSMR
 
 #### Triggering
 The P1 port only sends out a data telegram when pin 2 (`Data request`) is asserted to the 5V level. In the above schematic, we tie pin 2 to pin 1 (`+5V`) so it is always asserted, resulting in the digital meter sending out a data telegram every second. If you want to control the rate of telegram requests, e.g. if you are [using multiple dongles](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles), you can use an optocoupler like shown below. 
+
+![](images/extended_schematic.PNG)
 
 The optocoupler must **source at least 4mA** and maximum 10mA into pin 2 of the P1 port in order for the data telegram to be triggered. This can be achieved with a common PC817 optocoupler and the right current limiting resistors, although our production version of the P1 dongle uses a VO617A (SMD).
 
@@ -34,6 +38,9 @@ If you don't want to bother with soldering components and wires on a piece of pe
 The custom PCB features through-hole components, so it can be easily soldered even with basic soldering experience. 
 
 Because of the size of the through-hole components, the custom PCB does not feature an optocoupler. In stead, the P1 ports `Data request` pin is tied to the `+5V` line resulting in the digital meter sending a data telegram every second (see [triggering](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#triggering)).
+
+## Manufacturing your own custom PCB
+As the P1-dongle is open source, the schematic and design files are provided under the [/hardware](https://github.com/plan-d-io/P1-dongle/tree/main/hardware) folder of the main repository. Both Eagle CAD files as gerbers are provided, which you can use the manufacture your own custom PCBs at a fab of your choosing.
 
 ## P1 data cable
 The physical form factor of the P1-port is a **RJ12 6p6c** connector. It resembles the ubiquitous RJ45 network connector, but it's smaller and only has 6 pins. You will need a RJ12 6p6c cable to plug the P1-dongle into the P1-portof the digital meter.
