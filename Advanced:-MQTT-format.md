@@ -23,14 +23,14 @@ Example of the `active power consumption` measurement (which is sent to `data/de
 	"sensorId": "utility_meter.total_active_power"  
 }
 ```
-
+A description of the JSON fields is shown below. Some fields are COFY-application specific and can be ignored. Some fields are optional and will not be present in all MQTT payloads.  
 |**Field**|**Info**|**Optional?**|
 |---|---|---|
 |`entity`|Type of the data source|N|
 |`metric`|COFY-specific, see [EID API documentation](https://api.energyid.eu/docs.html#webhook)|Y|
 |`metricKind`|COFY-specific, see [EID API documentation](https://api.energyid.eu/docs.html#webhook)|Y|
-|`unit`|Unit of the measurement|N|
+|**`unit`**|Unit of the measurement|N|
 |`friendly_name`|Human readable name of the measurement|Y|
 |**`value`**|Measurement value|N|
-|`timestamp`|Timestamp of the measurement|N|
+|**`timestamp`**|Timestamp of the measurement|N|
 |`sensorId`|COFY-specific|Y|
