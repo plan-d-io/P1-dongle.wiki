@@ -58,3 +58,6 @@ sensor:
     name: "Utility meter total active power"
     value_template: "{{ value_json.value }}"
 ```
+
+## Last will
+On first connection with the MQTT broker, the P1-dongle will post `online` to the MQTT topic `data/devices/utility_meter`. If the connection is lost, this will change to `offline`. This can be used to keep track of the connection between the P1-dongle and the MQTT broker.
