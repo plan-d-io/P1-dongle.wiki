@@ -23,14 +23,18 @@ Example of the `active power consumption` measurement (which is sent to `data/de
 	"sensorId": "utility_meter.total_active_power"  
 }
 ```
-A description of the JSON fields is shown below. Some fields are COFY-application specific and can be ignored. Some fields are optional and will not be present in all MQTT payloads.  
+A description of the JSON fields is shown below. Some fields are COFY-application specific and can be ignored. Some fields are optional and will not be present in all MQTT payloads. The important fields are marked in **bold**.  
 |**Field**|**Info**|**Optional?**|
 |---|---|---|
 |`entity`|Type of the data source|N|
 |`metric`|COFY-specific, see [EID API documentation](https://api.energyid.eu/docs.html#webhook)|Y|
-|`metricKind`|COFY-specific, see [EID API documentation](https://api.energyid.eu/docs.html#webhook)|Y|
+|`metricKind`|COFY-specific, see [EID API documentation](https://api.energyid.eu/docs.html#webhook)|N|
 |**`unit`**|Unit of the measurement|N|
 |`friendly_name`|Human readable name of the measurement|Y|
 |**`value`**|Measurement value|N|
 |**`timestamp`**|Timestamp of the measurement|N|
 |`sensorId`|COFY-specific|Y|
+
+#### Timestamps
+Every P1 data telegram contains a timestamp of the internal meter clock of when the telegram was transmitted. By default, the P1-dongle uses this internal timestamp for the `timestamp` field in the MQTT payload.
+In some cases however, the P1 data telegram contains _timestamped measurement values_. These are measurement values followed by a timestamp that can be different from the internal meter time. If the measurement is timestamped, the P1-dongle will use this timestamp for the `timestamp` field.
