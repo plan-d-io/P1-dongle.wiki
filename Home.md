@@ -7,12 +7,14 @@ The P1 dongle only forwards data received from the P1 port. The main use case of
 # Build instructions
 This section contain the instructions on how to assemble the P1 dongle and load the firmware on it. There are different ways to approach this.  
 ### Do It Yourself
-- Building from scratch  
+- [Building from scratch](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#building-from-scratch)  
     _The die-hard maker is always looking for ways to repurpose those components they have lying around_  
-- Using the recommended hardware  
+- [Using the recommended hardware](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#using-the-recommended-hardware)  
 _Buy the recommended components and heat up your soldering iron_  
-- Using the DIY assembly kit  
+- [Using the DIY assembly kit](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#using-the-diy-assembly-kit)  
 _Same as above, but includes a custom PCB_  
+- [Manufacturing your own PCBs](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#manufacturing-your-own-custom-pcb)  
+_The design files of the P1 dongle are open source_  
 - Flashing instructions
 ### Using a pre-assembled unit  
 _Absolutely no soldering or firmware flashing involved. Also: no fun involved_
