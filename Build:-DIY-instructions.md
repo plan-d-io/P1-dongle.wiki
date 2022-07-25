@@ -22,6 +22,7 @@ You will need a:
 - [ATOM Lite microcontroller unit](https://shop.m5stack.com/products/atom-lite-esp32-development-kit)
 - [ATOMIC DIY Proto kit](https://shop.m5stack.com/products/atomic-proto-kit)
 - the components to build level shifter circuit(see above)  
+
 The above components can be bought at several online retailers.
 
 The ATOMIC DIY Proto kit is nice because it comes with a neat enclosure and fitting perfboard on which you can solder the circuit. The bundled connector only has 4 pins, but this is actually more than you need as you can combine the P1-port pins 1 (`+5V`) and 2 (`Data request`), and pins 3 (`Data ground`) and 6 (`Power ground`).
