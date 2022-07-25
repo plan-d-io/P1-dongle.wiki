@@ -13,7 +13,7 @@ If you want to learn more about the physical aspects of the P1-port and the DSMR
 #### Triggering
 The P1 port only sends out a data telegram when pin 2 (`Data request`) is asserted to the 5V level. In the above schematic, we tie pin 2 to pin 1 (`+5V`) so it is always asserted, resulting in the digital meter sending out a data telegram every second. If you want to control the rate of telegram requests, e.g. if you are [using multiple dongles](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles), you can use an optocoupler like shown below. 
 
-The optocoupler must **source at least 4mA** and maximum 10mA into pin 2 of the P1 port in order for the data telegram to be triggered. This can be achieved with a common PC817 optocoupler and the right current limiting resistors, although our production version of the P1 dongle uses a (SMD).
+The optocoupler must **source at least 4mA** and maximum 10mA into pin 2 of the P1 port in order for the data telegram to be triggered. This can be achieved with a common PC817 optocoupler and the right current limiting resistors, although our production version of the P1 dongle uses a VO617A (SMD).
 
 ## Using the recommended hardware
 If you need to buy a ESP32 anyway, you can just as good buy the hardware we use to build pre-assembled versions. We use the [M5Stack ATOM](https://m5stack.com/) line, which is an ecosystem of prototyping modules based around a ESP32 Pico D4 microcontroller.
