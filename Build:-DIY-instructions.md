@@ -21,6 +21,11 @@ If you need to buy a ESP32 anyway, you can just as good buy the hardware we use 
 You will need a:
 - [ATOM Lite microcontroller unit](https://shop.m5stack.com/products/atom-lite-esp32-development-kit)
 - [ATOMIC DIY Proto kit](https://shop.m5stack.com/products/atomic-proto-kit)
-- the components to build level shifter circuit(see above)
+- the components to build level shifter circuit(see above)  
+The above components can be bought at several online retailers.
 
-The ATOMIC DIY Proto kit is nice because it comes with a nice enclosure and a prototype PCB on which you can solder the circuit. The bundled connector only has 4 pins, but this is actually more than you need as you can combine the P1-port pins 1 (`+5V`) and 2 (`Data request`), and pins 3 (`Data ground`) and 6 (`Power ground`).
+The ATOMIC DIY Proto kit is nice because it comes with a neat enclosure and fitting perfboard on which you can solder the circuit. The bundled connector only has 4 pins, but this is actually more than you need as you can combine the P1-port pins 1 (`+5V`) and 2 (`Data request`), and pins 3 (`Data ground`) and 6 (`Power ground`).
+
+## Using the DIY assembly kit
+###COMING SOON
+If you don't want to bother with soldering components and wires on a piece of perfboard, you can also order a complete DIY kit consisting out of a ATOM Lite microcontroller and ATOMIC DIY Proto kit bundled with the components to build the level shifter and a custom PCB to solder them on.
