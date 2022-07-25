@@ -3,14 +3,16 @@ The P1 dongle is a open-source software and hardware project allowing anyone to 
 The P1 dongle only forwards data received from the P1 port. The main use case of this project is as a companion device to a local [Home Assistant](https://www.home-assistant.io/) installation or to any service supporting MQTT (local or remote). 
 
 # Build instructions
-This section contain the instructions on how to assemble the P1 dongle and load the firmware on it. There are different options available.
+This section contain the instructions on how to assemble the P1 dongle and load the firmware on it. There are different ways to approach this.  
+### Do It Yourself
 - Building from scratch  
     _The die-hard maker is always looking for ways to repurpose those components they have lying around_  
 - Using the recommended hardware  
 _Buy the recommended components and heat up your soldering iron_  
 - Using the DIY assembly kit  
 _Same as above, but includes a custom PCB_  
-- Using a pre-assembled unit  
+- Flashing instructions
+### Using a pre-assembled unit  
 _Absolutely no soldering or firmware flashing involved. Also: no fun involved_
 
 # Basic installation and usage
