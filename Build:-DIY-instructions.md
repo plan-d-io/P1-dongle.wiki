@@ -34,3 +34,12 @@ If you don't want to bother with soldering components and wires on a piece of pe
 The custom PCB features through-hole components, so it can be easily soldered even with basic soldering experience. 
 
 Because of the size of the through-hole components, the custom PCB does not feature an optocoupler. In stead, the P1 ports `Data request` pin is tied to the `+5V` line resulting in the digital meter sending a data telegram every second (see [triggering](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#triggering)).
+
+## P1 data cable
+The physical form factor of the P1-port is a **RJ12 6p6c** connector. It resembles the ubiquitous RJ45 network connector, but it's smaller and only has 6 pins. You will need a RJ12 6p6c cable to plug the P1-dongle into the P1-portof the digital meter.
+
+Some words of caution though. Most cables you will find in DIY shops are 6p4c, even if they claim to be RJ11/RJ12. RJ11 6p4c and RJ12 6p6c are the same form factor, but RJ11 only wires 4 of the 6 available contacts in the connector. 
+
+![RJ11 vs RJ12 contact configuration](https://instrumentic.info/img/RJ11-vs-RJ12-mg.jpg)
+
+Telephones (the main use for RJ11) only use 4 contacts, while the P1 port uses all 6 contacts. **A RJ11 6p4c cable will not work!**
