@@ -2,15 +2,25 @@ The P1 dongle is basically a ESP32 Pico D4 microcontroller with a small level sh
 
 
 ## Building from scratch
-There are multiple ways to realise the 5V-to-3.3V level shifter and inverter. Ours is based around a basic NPN transistor like the BC547 or 2N3904, a staple in most electronic home labs, and 3 resistors. A schematic is shown below.
+If you happen to have a ESP32 Pico D4 lying around, you can easily build the P1-dongle yourself. There are multiple ways to realise the 5V-to-3.3V level shifter and inverter. Ours is based around a basic NPN transistor like the BC547 or 2N3904, a staple in most electronic home labs, and 3 resistors. A schematic is shown below.
 
-The P1 port is transmit-only. We use ESP32 pin 21 as the receiving pin, but you can use any pin you like provided you change the pin number in the `HWSERIAL.begin` line in the setup() part of the code and recompile it.
+The P1 port is transmit-only. We use ESP32 pin 21 as the receiving pin, but you can use any pin you like provided you change the pin number in the `HWSERIAL.begin` line in the `setup()` part of the code and recompile it.
 
 The P1 port provides up to 250mA power between pin 1 (`+5V`) and pin 6 (`Power ground`). You can use this to power the ESP32 by connecting it to its 5V input pin. Note we place a low-drop Schottky diode on the 5V input to protect the ESP32 against accidental reverse polarisation, but this is completely optional.
+
+If you want to learn more about the physical aspects of the P1-port and the DSMR data telegram, we suggest you read up on the [P1 Companion Standard](https://www.netbeheernederland.nl/_upload/Files/Slimme_meter_15_a727fce1f1.pdf).
 
 #### Triggering
 The P1 port only sends out a data telegram when pin 2 (`Data request`) is asserted to the 5V level. You can tie pin 2 to pin 1 (`+5V`) so it is always asserted, resulting in the digital meter sending out a data telegram every second. If you want to control the rate of telegram requests, e.g. if you are [using multiple dongle](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles), you can use an optocoupler like shown below. 
 
 The optocoupler must **source at least 4mA** and maximum 10mA into pin 2 in order for the data telegram to be triggered. This can be achieved with a common PC817 optocoupler and the right current limiting resistors, although our production version of the P1 dongle uses a (SMD).
 
-If you want to learn more about the physical aspects of the P1-port and the DSMR data telegram, we suggest you read up on the [P1 Companion Standard](https://www.netbeheernederland.nl/_upload/Files/Slimme_meter_15_a727fce1f1.pdf).
+## Using the recommended hardware
+If you need to buy a ESP32 anyway, you can just as good buy the hardware we use to build pre-assembled versions. We use the [M5Stack ATOM)(https://m5stack.com/) line, which is an ecosystem of prototyping modules based around a ESP32 Pico D4 microcontroller.
+
+You will need a:
+- [ATOM Lite microcontroller unit](https://shop.m5stack.com/products/atom-lite-esp32-development-kit)
+- [ATOMIC DIY Proto kit](https://shop.m5stack.com/products/atomic-proto-kit)
+- the components to build level shifter circuit(see above)
+
+The ATOMIC DIY Proto kit is nice because it comes with a nice enclosure and a prototype PCB on which you can solder the circuit. The bundled connector only has 4 pins, but this is actually more than you need as you can combine the P1-port pins 1 (`+5V`) and 2 (`Data request`), and pins 3 (`Data ground`) and 6 (`Power ground`).
