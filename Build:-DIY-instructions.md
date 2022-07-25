@@ -11,7 +11,7 @@ The P1 port provides up to 250mA power between pin 1 (`+5V`) and pin 6 (`Power g
 If you want to learn more about the physical aspects of the P1-port and the DSMR data telegram, we suggest you read up on the [P1 Companion Standard](https://www.netbeheernederland.nl/_upload/Files/Slimme_meter_15_a727fce1f1.pdf).
 
 #### Triggering
-The P1 port only sends out a data telegram when pin 2 (`Data request`) is asserted to the 5V level. In the above schematic, we tie pin 2 to pin 1 (`+5V`) so it is always asserted, resulting in the digital meter sending out a data telegram every second. If you want to control the rate of telegram requests, e.g. if you are [using multiple dongle](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles), you can use an optocoupler like shown below. 
+The P1 port only sends out a data telegram when pin 2 (`Data request`) is asserted to the 5V level. In the above schematic, we tie pin 2 to pin 1 (`+5V`) so it is always asserted, resulting in the digital meter sending out a data telegram every second. If you want to control the rate of telegram requests, e.g. if you are [using multiple dongles](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles), you can use an optocoupler like shown below. 
 
 The optocoupler must **source at least 4mA** and maximum 10mA into pin 2 in order for the data telegram to be triggered. This can be achieved with a common PC817 optocoupler and the right current limiting resistors, although our production version of the P1 dongle uses a (SMD).
 
