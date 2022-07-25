@@ -32,4 +32,4 @@ If you don't want to bother with soldering components and wires on a piece of pe
 
 The custom PCB features through-hole components, so it can be easily soldered even with basic soldering experience. 
 
-Because of the size of the through-hole components, the custom PCB does not feature an optocoupler. In stead, the P1 ports `Data request` pin is tied to the `+5V` line resulting in the digital meter sending a data telegram every second.
+Because of the size of the through-hole components, the custom PCB does not feature an optocoupler. In stead, the P1 ports `Data request` pin is tied to the `+5V` line resulting in the digital meter sending a data telegram every second (see [triggering](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#triggering).
