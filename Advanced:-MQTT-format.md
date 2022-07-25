@@ -29,8 +29,8 @@ Example of the `active power consumption` measurement (which is sent to `data/de
 |`entity`|Type of the data source|N|
 |`metric`|COFY-specific, see [EID API documentation](https://api.energyid.eu/docs.html#webhook)|Y|
 |`metricKind`|COFY-specific, see [EID API documentation](https://api.energyid.eu/docs.html#webhook)|Y|
-|`unit`|Unit of the measurement|Y|
+|`unit`|Unit of the measurement|N|
 |`friendly_name`|Human readable name of the measurement|Y|
-|`value`|Measurement value|Y|
-|`timestamp`|Timestamp of the measurement|Y|
+|**`value`**|Measurement value|N|
+|`timestamp`|Timestamp of the measurement|N|
 |`sensorId`|COFY-specific|Y|
