@@ -49,3 +49,20 @@ python3 -m esptool --chip esp32 --port /dev/YOURSERIALPORTHERE --baud 115200 --b
 ```
 
 After uploading has been completed you need to restart the ESP32, e.g. by pressing the reset button on the side if you use an M5 ATOM.  If using an M5 ATOM, the LED should first turn red, then green. This means the firmware flashing has executed successfully.
+
+## Using the Arduino IDE (e.g. compiling it yourself)
+The P1-dongle firmware is written as an Arduino project which can be opened through the Arduino IDE or any compatible IDE (e.g. PlatformIO). This allows anyone to compile or change the firmware themselves. However, at the start of this project (2019) I made a platform freeze. This means compilation might or might not work on more recent versions of the Arduino IDE, used library versions or current ESP core version. YMMV.
+
+Below are instructions that work on Arduino IDE 1.8.16 with ESP core 1.0.6.
+
+- Download this repo into your Arduino sketch folder
+- Replace default WiFiClientSecure library in your Arduino library folder with the version included here
+> The default WiFiClientSecure does not support verification of arbitrary TLS certificates,
+> which is required to connect to user provided MQTTS or HTTPS servers. 
+- Open and compile the P1-dongle-V**X.YY**.ino sketch in the Arduino IDE (with **X.YY** the current release number)
+> The Arduino IDE will throw errors indicating missing libraries, which you can 
+> install through the library manager
+- Flash the sketch to the ESP32 using the following settings:
+  - Flash mode: DIO
+  - Partion mode: minimal SPIFFS
+- After flashing, use the ESP32 Sketch Data Upload function to transfer the web interface files to the ESP32
