@@ -44,4 +44,6 @@ The firmware loading is now complete. You can close the ESP32 download tool. If 
 [esptool](https://github.com/espressif/esptool) is a Python-based, open-source, platform-independent utility to communicate with the ROM bootloader in Espressif chips. It requires your system to have Python installed, and some command line experience. Please use their instructions on how to get it up and running.
 
 Flashing with esptool requires the same 5 files as above. From a command line, launch the following command (change the serial port and binary name):
-`python3 -m esptool --chip esp32 --port /dev/YOURSERIALPORTHERE --baud 115200 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 80m --flash_size detect 0xe000 boot_app0.bin 0x1000 bootloader_dio_80m.bin 0x10000 P1-dongle-VX.YY.ino.bin 0x8000 P1-dongle-VX.YY.ino.partitions.bin 0x3D0000 P1-dongle-VX.YY.spiffs.bin`
+```
+python3 -m esptool --chip esp32 --port /dev/YOURSERIALPORTHERE --baud 115200 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 80m --flash_size detect 0xe000 boot_app0.bin 0x1000 bootloader_dio_80m.bin 0x10000 P1-dongle-VX.YY.ino.bin 0x8000 P1-dongle-VX.YY.ino.partitions.bin 0x3D0000 P1-dongle-VX.YY.spiffs.bin
+```
