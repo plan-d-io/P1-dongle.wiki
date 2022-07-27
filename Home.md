@@ -19,7 +19,8 @@ _The design files of the P1-dongle are provided open source_
 
 **[Flashing instructions](https://github.com/plan-d-io/P1-dongle/wiki/Build:-flashing-instructions)**
 ### Using a pre-assembled unit  
-_Absolutely no soldering or firmware flashing involved. Also: no fun involved_
+- COMING SOON  
+    _Absolutely no soldering or firmware flashing involved. Also: no fun involved_
 
 # Basic installation and usage
 How to connect the dongle to the P1 port and get the metering data to the local network or internet.
