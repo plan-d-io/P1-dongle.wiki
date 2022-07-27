@@ -40,7 +40,7 @@ The custom PCB features through-hole components, so it can be easily soldered ev
 Because of the size of the through-hole components, the custom PCB does not feature an optocoupler. In stead, the P1 ports `Data request` pin is tied to the `+5V` line resulting in the digital meter sending a data telegram every second (see [triggering](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#triggering)).
 
 ## Manufacturing your own custom PCB
-As the P1-dongle is open source, the schematic and design files are provided under the [/hardware](https://github.com/plan-d-io/P1-dongle/tree/main/hardware) folder of the main repository. Both Eagle CAD files as gerbers are provided, which you can use the manufacture your own custom PCBs at a fab of your choosing.
+As the P1-dongle is open source, the schematic and design files are provided under the [/hardware](https://github.com/plan-d-io/P1-dongle/tree/main/hardware) folder of the main repository. Both Eagle CAD files as gerbers are provided, which you can use to manufacture your own custom PCBs at a fab of your choosing.
 
 ## P1 data cable
 The physical form factor of the P1-port is a **RJ12 6p6c** connector. It resembles the ubiquitous RJ45 network connector, but it's smaller and only has 6 pins. You will need a RJ12 6p6c cable to plug the P1-dongle into the P1-portof the digital meter.
