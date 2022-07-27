@@ -22,6 +22,7 @@ In the dialogue box, select `chipType: ESP32` and click `OK`
 In the following screen, be sure to select the right `COM` port your ESP32 is attached to, and set the `BAUD` rate to 115200. We recommend to click `ERASE` first, so any existing firmware and data on your ESP32 are deleted.
 
 After clicking `ERASE`, wait for the green box to display `FINISH`.  
+
 Next you need to add the 5 firmware files and set the right memory location on the ESP32 to flash them to.
 - `boot_app0.bin`@ 0xe000
 - `bootloader_dio_80m.bin` @ 0x1000
