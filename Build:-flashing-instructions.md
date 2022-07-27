@@ -1,6 +1,6 @@
 **Only required for DIY builds!**  
 Instructions on how to get the P1-dongle firmware loaded on your ESP32.
-## Binaries
+## Using binaries
 The easiest (and preferred) way of loading the firmware on your ESP32 is by using the pre-compiled binaries, which you can find in the [/bin](https://github.com/plan-d-io/P1-dongle/tree/main/bin) folder. You will need 5 files:
 - boot_app0.bin
 - bootloader_dio_80m.bin
