@@ -53,12 +53,12 @@ After uploading has been completed you need to restart the ESP32, e.g. by pressi
 ## Using the Arduino IDE (compiling it yourself)
 The P1-dongle firmware is written as an Arduino project which can be opened through the Arduino IDE or any compatible IDE (e.g. PlatformIO). This allows anyone to compile or change the firmware themselves. However, at the start of this project (2019) I made a platform freeze. This means compiling might or might not work on more recent versions of the Arduino IDE, used library versions or current ESP core version. YMMV.
 
-Below are instructions that work on Arduino IDE 1.8.16 with ESP core 1.0.6.
+Below are instructions that work on Arduino IDE 1.8.16 with ESP core 1.0.6. They require experience with the Arduino IDE.
 
 - Download this repo into your Arduino sketch folder
 - Replace default WiFiClientSecure library in your Arduino library folder with the version included here
-> The default WiFiClientSecure does not support verification of arbitrary TLS certificates,
-> which is required to connect to user provided MQTTS or HTTPS servers. 
+> The default WiFiClientSecure library did not support verification of arbitrary TLS certificates in 2019,
+> which is required to connect to user provided MQTTS or HTTPS servers. I made a bespoke version of the library to support this.
 - Open and compile the P1-dongle-V**X.YY**.ino sketch in the Arduino IDE (with **X.YY** the current release number)
 > The Arduino IDE will throw errors indicating missing libraries, which you can 
 > install through the library manager
