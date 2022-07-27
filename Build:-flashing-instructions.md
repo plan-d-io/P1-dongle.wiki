@@ -21,6 +21,7 @@ Unzip the file, and open the flash download tool executable inside.
 >Depending on your Windows install, you might get some security warnings and/or require admin privileges
 
 In the dialogue box, select `chipType: ESP32` and click `OK`  
+
 ![](images/flash_flashtool_dialogue.PNG)
 
 In the following screen, be sure to select the right `COM` port your ESP32 is attached to, and set the `BAUD` rate to 115200. We recommend to click `ERASE` first, so any existing firmware and data on your ESP32 are deleted.
@@ -35,6 +36,7 @@ Next you need to add the 5 firmware files and set the right memory location on t
 - `P1-dongle-VX.YY.spiffs.bin` @ 0x3D0000
 
 ![](images/flash_flashtool_settings.PNG)
+
 All other options should be left like in the example above.
 
 Click `START`. The firmware is now being uploaded. This can take a few minutes.
