@@ -5,6 +5,7 @@ The easiest (and preferred) way of loading the firmware on your ESP32 is by usin
 - P1-dongle-V**X**.**YY**.ino.bin
 - P1-dongle-V**X**.**YY**.ino.partitions.bin
 - P1-dongle-V**X**.**YY**.spiffs.bin  
+
 With V**X**.**YY** being the release number of the latest release (e.g. V0.91).
 ### Using the Espressif Flash Download Tool (Windows)
 Espressif provides a graphical tool to transfer firmware to and from a ESP-microcontroller. You can download it from [their website](https://www.espressif.com/en/support/download/other-tools).
