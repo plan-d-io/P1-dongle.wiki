@@ -26,9 +26,9 @@ After clicking `ERASE`, wait for the green box to display `FINISH`.
 Next you need to add the 5 firmware files and set the right memory location on the ESP32 to flash them to.
 - `boot_app0.bin`@ 0xe000
 - `bootloader_dio_80m.bin` @ 0x1000
-- `P1-dongle-V**X**.**YY**.ino.bin` @ 0x10000
-- `P1-dongle-V**X**.**YY**.ino.partitions.bin` @ 0x8000
-- `P1-dongle-V**X**.**YY**.spiffs.bin` @ 0x3D0000
+- `P1-dongle-VX.YY.ino.bin` @ 0x10000
+- `P1-dongle-VX.YY.ino.partitions.bin` @ 0x8000
+- `P1-dongle-VX.YY.spiffs.bin` @ 0x3D0000
 
 All other options should be left like in the example above.
 
