@@ -13,6 +13,7 @@ With V**X**.**YY** being the release number of the latest release (e.g. V**0**.*
 These binaries are compiled for a ESP32-PICO-D4 with a flash size of at least 4MB. If you have another ESP32 microcontroller, you will need to compile them yourself (see [below](https://github.com/plan-d-io/P1-dongle/wiki/Build:-flashing-instructions#using-the-arduino-ide-compiling-it-yourself)).
 
 Note that in order to download binaries from Github, you need to click the `Download` button.
+![](images/flash_flashtool_download.PNG)
 ### Using the Espressif Flash Download Tool (Windows)
 Espressif provides a graphical tool to transfer firmware to and from a ESP-microcontroller. You can download it from [their website](https://www.espressif.com/en/support/download/other-tools).
 
@@ -20,6 +21,7 @@ Unzip the file, and open the flash download tool executable inside.
 >Depending on your Windows install, you might get some security warnings and/or require admin privileges
 
 In the dialogue box, select `chipType: ESP32` and click `OK`
+![](images/flash_flashtool_dialogue.PNG)
 
 In the following screen, be sure to select the right `COM` port your ESP32 is attached to, and set the `BAUD` rate to 115200. We recommend to click `ERASE` first, so any existing firmware and data on your ESP32 are deleted.
 
@@ -32,6 +34,7 @@ Next you need to add the 5 firmware files and set the right memory location on t
 - `P1-dongle-VX.YY.ino.partitions.bin` @ 0x8000
 - `P1-dongle-VX.YY.spiffs.bin` @ 0x3D0000
 
+![](images/flash_flashtool_settings.PNG)
 All other options should be left like in the example above.
 
 Click `START`. The firmware is now being uploaded. This can take a few minutes.
