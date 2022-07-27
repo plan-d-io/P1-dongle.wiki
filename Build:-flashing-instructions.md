@@ -38,7 +38,7 @@ Click `START`. The firmware is now being uploaded. This can take a few minutes.
 
 After the green box displays `FINISH` again you need to restart the ESP32, e.g. by pressing the reset button on the side if you use an M5 ATOM.
 
-The firmware loading is now complete. You can close the ESP32 download tool. If using an M5 ATOM, the LED should turn first turn red, then green. This means the firmware flashing is executing successfully and you can now proceed to configure the P1-dongle.
+The firmware loading is now complete. You can close the ESP32 download tool. If using an M5 ATOM, the LED should first turn red, then green. This means the firmware flashing is executing successfully and you can now proceed to configure the P1-dongle.
 
 ### Using esptool (Windows, Mac, Linux)
 [esptool](https://github.com/espressif/esptool) is a Python-based, open-source, platform-independent utility to communicate with the ROM bootloader in Espressif chips. It requires your system to have Python installed, and some command line experience. Please use their instructions on how to get it up and running.
