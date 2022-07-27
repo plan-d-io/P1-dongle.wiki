@@ -23,7 +23,7 @@ _The design files of the P1-dongle are provided open source_
     _Absolutely no soldering or firmware flashing involved. Also: no fun involved_
 
 # Basic installation and usage
-How to connect the dongle to the P1 port and get the metering data to the local network or internet.
+How to connect the dongle to the P1 port and get the metering data to the local network or internet. Note that these instructions are mainly targetted towards the [recommended hardware](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#using-the-recommended-hardware).
 - [Preparing your digital meter (READ FIRST)](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-preparing-the-digital-meter)
 - [Connecting the dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-connecting-the-P1-dongle)
 - [Basic configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-configuration)  
