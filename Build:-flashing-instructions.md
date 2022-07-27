@@ -55,7 +55,7 @@ The P1-dongle firmware is written as an Arduino project which can be opened thro
 
 Below are instructions that work on Arduino IDE 1.8.16 with ESP core 1.0.6. They require experience with the Arduino IDE.
 
-- Download this repo into your Arduino sketch folder
+- Download the repo into your Arduino sketch folder
 - Replace default WiFiClientSecure library in your Arduino library folder with the version included here
 > The default WiFiClientSecure library did not support verification of arbitrary TLS certificates in 2019,
 > which is required to connect to user provided MQTTS or HTTPS servers. I made a bespoke version of the library to support this.
