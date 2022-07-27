@@ -12,7 +12,7 @@ With V**X**.**YY** being the release number of the latest release (e.g. V**0**.*
 
 These binaries are compiled for a ESP32-PICO-D4 with a flash size of at least 4MB. If you have another ESP32 microcontroller, you will need to compile them yourself (see [below](https://github.com/plan-d-io/P1-dongle/wiki/Build:-flashing-instructions#using-the-arduino-ide-compiling-it-yourself)).
 
-Note that in order to download binaries from Github, you need to click the `Download` button.  
+Note that in order to download binaries from Github, you need to click the `Download` button after opening them.  
 ![](images/flash_flashtool_download.PNG)
 ### Using the Espressif Flash Download Tool (Windows)
 Espressif provides a graphical tool to transfer firmware to and from a ESP-microcontroller. You can download it from [their website](https://www.espressif.com/en/support/download/other-tools).
