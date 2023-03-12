@@ -4,11 +4,9 @@ Instructions on how to get the P1-dongle firmware loaded on your ESP32.
 The easiest (and preferred) way of loading the firmware on your ESP32 is by using the pre-compiled binaries, which you can find in the [/bin](https://github.com/plan-d-io/P1-dongle/tree/main/bin) folder. You will need 5 files:
 - boot_app0.bin
 - bootloader_dio_80m.bin
-- P1-dongle-V**X**.**YY**.ino.bin
-- P1-dongle-V**X**.**YY**.ino.partitions.bin
-- P1-dongle-V**X**.**YY**.spiffs.bin  
-
-With V**X**.**YY** being the release number of the latest release (e.g. V**0**.**91**).
+- P1-dongle.ino.bin
+- P1-dongle.ino.partitions.bin
+- P1-dongle.spiffs.bin  
 
 These binaries are compiled for a ESP32-PICO-D4 with a flash size of at least 4MB. If you have another ESP32 microcontroller, you will need to compile them yourself (see [below](https://github.com/plan-d-io/P1-dongle/wiki/Build:-flashing-instructions#using-the-arduino-ide-compiling-it-yourself)).
 
@@ -31,9 +29,9 @@ After clicking `ERASE`, wait for the green box to display `FINISH`.
 Next you need to add the 5 firmware files and set the right memory location on the ESP32 to flash them to.
 - `boot_app0.bin`@ 0xe000
 - `bootloader_dio_80m.bin` @ 0x1000
-- `P1-dongle-VX.YY.ino.bin` @ 0x10000
-- `P1-dongle-VX.YY.ino.partitions.bin` @ 0x8000
-- `P1-dongle-VX.YY.spiffs.bin` @ 0x3D0000
+- `P1-dongle.ino.bin` @ 0x10000
+- `P1-dongle.ino.partitions.bin` @ 0x8000
+- `P1-dongle.spiffs.bin` @ 0x3D0000
 
 ![](images/flash_flashtool_settings.PNG)
 
@@ -50,7 +48,7 @@ The firmware loading is now complete. You can close the ESP32 download tool. If 
 
 Flashing with esptool requires the same 5 files as above. From a command line, launch the following command (change the serial port and binary name):
 ```
-python3 -m esptool --chip esp32 --port /dev/YOURSERIALPORTHERE --baud 115200 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 80m --flash_size detect 0xe000 boot_app0.bin 0x1000 bootloader_dio_80m.bin 0x10000 P1-dongle-VX.YY.ino.bin 0x8000 P1-dongle-VX.YY.ino.partitions.bin 0x3D0000 P1-dongle-VX.YY.spiffs.bin
+python3 -m esptool --chip esp32 --port /dev/YOURSERIALPORTHERE --baud 115200 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 80m --flash_size detect 0xe000 boot_app0.bin 0x1000 bootloader_dio_80m.bin 0x10000 P1-dongle.ino.bin 0x8000 P1-dongle.ino.partitions.bin 0x3D0000 P1-dongle.spiffs.bin
 ```
 
 After uploading has been completed you need to restart the ESP32, e.g. by pressing the reset button on the side if you use an M5 ATOM.  If using an M5 ATOM, the LED should first turn red, then green. This means the firmware flashing has executed successfully.
@@ -64,7 +62,7 @@ Below are instructions that work on Arduino IDE 1.8.16 with ESP core 1.0.6. They
 - Replace default WiFiClientSecure library in your Arduino library folder with the version included here
 > The default WiFiClientSecure library did not support verification of arbitrary TLS certificates in 2019,
 > which is required to connect to user provided MQTTS or HTTPS servers. I made a bespoke version of the library to support this.
-- Open and compile the P1-dongle-V**X.YY**.ino sketch in the Arduino IDE (with **X.YY** the current release number)
+- Open and compile the P1-dongle.ino sketch in the Arduino IDE
 > The Arduino IDE will throw errors indicating missing libraries, which you can 
 > install through the library manager
 - Flash the sketch to the ESP32 using the following settings:
