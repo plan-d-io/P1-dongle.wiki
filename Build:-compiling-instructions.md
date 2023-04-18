@@ -4,7 +4,7 @@ Instructions on how to setup the Arduino IDE to edit and compile the firmware on
 _This guide is aimed towards Windows users, but the instructions are general enough to be useful for users of other OS'es as well._
 * Arduino IDE 1.8.19
 * arduino-esp32 core 2.0.7
-* Modified [WiFiClientSecure library](https://github.com/plan-d-io/P1-dongle/tree/main/WiFiClientSecure)
+* Modified [WiFiClientSecure library](https://github.com/realto-energy/connect-p1dongle-firmware/tree/main/WiFiClientSecure)
 > The default WiFiClientSecure doesn't support TLS certificate bundle streaming from SPIFFS
 * GitHub CLI or Desktop
 > This guide uses Github CLI
@@ -14,7 +14,7 @@ _This guide is aimed towards Windows users, but the instructions are general eno
 > For windows users, you can also use [git-scm](https://git-scm.com/download/win)
 * Verify git works by opening a terminal or command prompt and typing the `git version` command
 * In the terminal or prompt, navigate to a folder to store the firmware code in
-* Execute the command `git clone https://github.com/plan-d-io/P1-dongle.git`. You now have a local copy of this repository.
+* Execute the command `git clone https://github.com/realto-energy/connect-p1dongle-firmware.git`. You now have a local copy of this repository.
 * If you want to update the local repository to the latest version, use `git pull -p` from inside this folder
 > This repository has multiple branches. `main` and `develop` are the most active. You might want to switch to `develop` for the latest firmware by using the command `git checkout develop`.
 ## Setup your the Arduino IDE
@@ -51,7 +51,7 @@ spiffs,   data, spiffs,  0x3D0000,0x30000,
 ```
 ## Compiling the firmware
 * Restart the Arduino IDE
-* Open the `P1-dongle.ino` file in this repository
+* Open the `connect-p1dongle-firmware.ino` file in this repository
 * Go to _Tools_>_Board_>_ESP32 Arduino_ and select _M5Stack-ATOM_
 * Go to _Tools_>_Upload Speed_ and select _115200_
 * Go to _Tools_>_Partition Scheme_ and select _Minimal SPIFFS (Large APPS with OTA)_
