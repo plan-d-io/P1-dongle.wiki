@@ -18,6 +18,8 @@ _Same as above, but using a custom PCB_
 _The design files of the P1-dongle are provided open source_  
 
 **[Flashing instructions](https://github.com/plan-d-io/P1-dongle/wiki/Build:-flashing-instructions)**
+
+**[Compiling instructions (including how to set up your IDE)](https://github.com/plan-d-io/P1-dongle/wiki/Build:-compiling-instructions)
 ### Using a pre-assembled unit  
 - COMING SOON  
     _Absolutely no soldering or firmware flashing involved. Also: no fun involved_
