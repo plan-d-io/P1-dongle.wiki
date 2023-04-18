@@ -35,6 +35,20 @@ _This guide is aimed towards Windows users, but the instructions are general eno
 * Replace the default WiFiClientSecure library with the one included in this repository
   * Find the default library. E.g. in standard Windows installs, this should be somewhere like `C:\Users\**YOURUSERNAME**\AppData\Local\Arduino15\packages\esp32\hardware\esp32\2.0.7\libraries`
   * Overwrite with the WiFiClientSecure folder included in this repository
+* Change the ESP32 partition table
+> As of ESP32-arduino core 2.07, a coredump partition is reserved to store core crash debug dumps. This modifies the space available to the SPIFFS partition, making it incompatible with firmware developed on previous versions of the ESP core.
+  * Find the default `min_spiffs.csv` partition table. E.g. in standard Windows installs, this should be somewhere like `C:\Users\**YOURUSERNAME**\AppData\Local\Arduino15\packages\esp32\hardware\esp32\2.0.7\tools\partitions`
+  * Open the `min_spiffs.csv` file
+  * Remove the `coredump` line
+  * Edit the `spiffs` line so it ends with `0x30000,`. The file should look like this
+```
+# Name,   Type, SubType, Offset,  Size, Flags
+nvs,      data, nvs,     0x9000,  0x5000,
+otadata,  data, ota,     0xe000,  0x2000,
+app0,     app,  ota_0,   0x10000, 0x1E0000,
+app1,     app,  ota_1,   0x1F0000,0x1E0000,
+spiffs,   data, spiffs,  0x3D0000,0x30000,
+```
 ## Compiling the firmware
 * Restart the Arduino IDE
 * Open the `P1-dongle.ino` file in this repository
