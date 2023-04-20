@@ -33,7 +33,7 @@ After the green box displays `FINISH` again you need to restart the ESP32, e.g. 
 The firmware loading is now complete. You can close the ESP32 download tool. If using an M5 ATOM, the LED should first turn red, then green. This means the firmware flashing has executed successfully.
 
 ### Using esptool (Windows, Mac, Linux)
-[esptool](https://github.com/espressif/esptool) is a Python-based, open-source, platform-independent utility to communicate with the ROM bootloader in Espressif chips. It requires your system to have Python installed, and some command line experience. Please use their instructions on how to get it up and running.
+[esptool](https://github.com/espressif/esptool) is a Python-based, open-source, platform-independent utility to communicate with the ROM bootloader in Espressif chips. It requires your system to have Python installed, and some command line experience. Please use [their instructions](https://docs.espressif.com/projects/esptool/en/latest/esp32/) on how to get it up and running.
 
 > Note: you need Python 3 installed on your system to use esptool
 
