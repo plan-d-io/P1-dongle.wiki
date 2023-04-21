@@ -41,3 +41,8 @@ Topics not covered above
 - [Using the P1 dongle together with another dongle](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles)
 - Home Assistant integration
 - [MQTT format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-MQTT-format)
+
+### Project sponsors
+**Elia Innovation**
+
+![](https://raw.githubusercontent.com/wiki/plan-d-io/P1-dongle/images/eliagroup.png)
