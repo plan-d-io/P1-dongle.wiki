@@ -2,7 +2,7 @@
 
 Once the P1 port is [opened](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-preparing-the-digital-meter) and the P1-dongle is [connected](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-connecting-the-P1-dongle), its LED should start shining red (booting), changing to green (access point mode) after some seconds.
 
-The dongle can now be configured through its web interface. Use a smartphone, tablet or laptop and scan for wifi networks. You should see a network named `COFY`, followed by a bunch of letters and number, e.g. `COFY33DC`. Connect to this network. 
+The dongle can now be configured through its web interface. Use a smartphone, tablet or laptop and scan for wifi networks. You should see a network named `p1dongle`. Connect to this network. 
 
 >You might receive an error that this network has no internet connectivity, make sure your device still connects to this network.  
 >When using a smartphone, it's recommended to turn off the mobile connection. When using a laptop, make sure it's not connected to a wired network.
