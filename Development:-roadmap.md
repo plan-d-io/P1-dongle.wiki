@@ -1,7 +1,7 @@
 ## Development roadmap
 _A provisional roadmap for future developments._
 
-**PS: if anyone would be interested in developing a native Home Assistant, please drop me a line.**
+**PS: if anyone would be interested in developing a native Home Assistant integration, please drop me a line. This requires Python/webdev skills (beyond my embedded capabilities).**
 
 ### Code rewrite/refactoring/documentation ![](https://img.shields.io/badge/Type-Improvement-brightgreen)  ![](https://img.shields.io/badge/Priority-High-brightgreen) ![](https://img.shields.io/badge/Status-In%20progress-brightgreen)
 
