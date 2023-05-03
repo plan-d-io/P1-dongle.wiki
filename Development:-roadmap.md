@@ -13,7 +13,7 @@ Adding specific DSMR fields.
 
 ### RESTful API for configuration ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-Planned-orange)
 
-Replacing the current HTTP interface with a RESTful API, exposing all configurable settings, using JSONified data, implementing POST method. This will make interfacing to third-party configuration apps much easier.
+Replacing the current HTTP interface with a RESTful API, exposing all configurable settings, using JSONified data, adding POST method. This will make interfacing to third-party configuration apps much easier.
 
 ### WiFi relay control based on capacity tariff ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-Planned-orange)
 
