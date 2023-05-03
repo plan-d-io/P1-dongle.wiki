@@ -17,7 +17,7 @@ Replacing the current HTTP interface with a RESTful API, exposing all configurab
 
 ### WiFi relay control based on capacity tariff ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-Planned-orange)
 
-Allow the dongle to switch Shelly wifi relays or smart plugs based on a configurable max power draw peak. The dongle will automatically detect the Shelly wifi relay or smart dongle on the local network. The user will be able to select the wifi relay or smart plug and configure a max power peak. If the quarter hourly power draw, as monitored and extrapolated by the dongle, is expected to surpass this peak, the wifi relay or smart plug will turned off.
+Allow the dongle to switch Shelly wifi relays or smart plugs based on a configurable max power draw peak. The dongle will automatically detect the Shelly wifi relay or smart dongle on the local network. The user will be able to select the wifi relay or smart plug and configure a max power peak. If the quarter hourly power draw, as monitored and extrapolated by the dongle, is expected to surpass this peak, the wifi relay or smart plug will be turned off.
 
 ### LoRa based long range dongle ![](https://img.shields.io/badge/Type-New%20development-orange) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-Long%20term-red)
 
