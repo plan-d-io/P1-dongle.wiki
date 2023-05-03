@@ -30,3 +30,7 @@ Add RESTful API exposing all configured data points from the smart meter. Could 
 ### MQTT broker ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-Long%20term-red)
 
 Add MQTT broker functionality to the dongle, allowing the device to act as a (basic) gateway device for HEMS/CEMS.
+
+### Data ringbuffer ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-Long%20term-red)
+
+Keep track of failed/successful uploads of P1 data to remote host/broker. Buffer failed uploads in RAM to be resent later.
