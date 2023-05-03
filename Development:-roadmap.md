@@ -25,7 +25,7 @@ Version of the P1 dongle using the LoRa (Low power, long range) wireless protoco
 
 ### RESTful API for data access ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-Planned-orange)
 
-Add RESTful API exposing all configured data points from the smart meter.
+Add RESTful API exposing all configured data points from the smart meter. Could be given higher priority for possible HA native integration.
 
 ### MQTT broker ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-Long%20term-red)
 
