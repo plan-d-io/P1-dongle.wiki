@@ -15,7 +15,7 @@ Replacing the current HTTP interface with a RESTful API, exposing all configurab
 
 A one-click flow to integrate the dongle with the [EnergieID platform](https://energieid.be/nl), delivering powerful visualisation and insights in your consumption data.
 
-### LoRa based long range dongle ![](https://img.shields.io/badge/Type-New%20development-orange) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-Planned-orange)
+### LoRa based long range dongle ![](https://img.shields.io/badge/Type-New%20development-orange) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-Planned-orange)
 
 Version of the P1 dongle using the LoRa (Low power, long range) wireless protocol. Useful for digital meters in places without wifi coverage (e.g. cellar, outside, meter battery of appartment building, ...)
 
