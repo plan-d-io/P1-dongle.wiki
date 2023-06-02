@@ -15,10 +15,9 @@ Adding specific DSMR fields.
 
 Replacing the current HTTP interface with a RESTful API, exposing all configurable settings, using JSONified data, adding POST method. This will make interfacing to third-party configuration apps much easier.
 
-
 ### Extended EnergieID integration ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-Planned-orange)
 
-A one-click flow to integrate the dongle with the EnergieID platform, delivering powerful visualisation and insights in your consumption data.
+A one-click flow to integrate the dongle with the [EnergieID platform](https://energieid.be/nl), delivering powerful visualisation and insights in your consumption data.
 
 ### WiFi relay control based on capacity tariff ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-Planned-orange)
 
