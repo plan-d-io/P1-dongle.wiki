@@ -7,10 +7,6 @@ _A provisional roadmap for future developments. The timeline is roughly the orde
 
 Optimising and refactoring the code to improve collaboration with other developers.
 
-### Full support for Dutch DSMR ![](https://img.shields.io/badge/Type-Improvement-brightgreen) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-Done-brightgreen)
-
-Adding specific DSMR fields.
-
 ### RESTful API for configuration ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-In%20progress-brightgreen)
 
 Replacing the current HTTP interface with a RESTful API, exposing all configurable settings, using JSONified data, adding POST method. This will make interfacing to third-party configuration apps much easier.
@@ -38,3 +34,7 @@ Add MQTT broker functionality to the dongle, allowing the device to act as a (ba
 ### Data ringbuffer ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-Long%20term-red)
 
 Keep track of failed/successful uploads of P1 data to remote host/broker. Buffer failed uploads in RAM to be resent later.
+
+### Full support for Dutch DSMR ![](https://img.shields.io/badge/Type-Improvement-brightgreen) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-Done-brightgreen)
+
+Adding specific DSMR fields.
