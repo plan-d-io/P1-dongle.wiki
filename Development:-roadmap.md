@@ -7,13 +7,18 @@ _A provisional roadmap for future developments. The timeline is roughly the orde
 
 Optimising and refactoring the code to improve collaboration with other developers.
 
-### Full support for Dutch DSMR ![](https://img.shields.io/badge/Type-Improvement-brightgreen) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-In%20progress-brightgreen)
+### Full support for Dutch DSMR ![](https://img.shields.io/badge/Type-Improvement-brightgreen) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-Done-brightgreen)
 
 Adding specific DSMR fields.
 
-### RESTful API for configuration ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-Planned-orange)
+### RESTful API for configuration ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-In%20progress-brightgreen)
 
 Replacing the current HTTP interface with a RESTful API, exposing all configurable settings, using JSONified data, adding POST method. This will make interfacing to third-party configuration apps much easier.
+
+
+### Extended EnergieID integration ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-Planned-orange)
+
+A one-click flow to integrate the dongle with the EnergieID platform, delivering powerful visualisation and insights in your consumption data.
 
 ### WiFi relay control based on capacity tariff ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-Planned-orange)
 
