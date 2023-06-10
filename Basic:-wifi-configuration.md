@@ -16,7 +16,7 @@ Save the configuration by clicking on the green `Submit query` button. A green i
 ## Accessing the dongle once connected to your home network
 Please note settings are only applied after a reboot. However it is first recommended to configure the cloud settings before rebooting. After saving the wifi settings and rebooting, the dongle will exit access point mode and connect to your wifi network instead. If the cloud settings are not configured and your network does not support mDNS, you will need to find the P1 dongles' IP address in the client table of your network router in order to access the web interface again.
 
-Please make a note of the wifi networks' name. If your local network supports mDNS, you can use this to access the web interface after connecting the P1 dongle to the network. E.g. if the wifi network is called `COFY33DC`, you will find the web interface at `http://cofy33dc.local`.  
+If your local network supports mDNS, you will find the web interface at `http://p1dongle.local`.  
 
 ## Troubleshooting
 If the LED on the dongle turns blue, this means it has successfully connected to your home wifi network. If a connection did not succeed, the dongle will fall back to access point mode, and the LED will turn green. When connecting to the access point and opening the dongles main portal page, the reason for not being able to connect to the wifi network will be displayed on top (e.g. mistyped the password).
