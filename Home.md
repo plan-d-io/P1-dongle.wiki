@@ -21,8 +21,7 @@ _The design files of the P1-dongle are provided open source_
 
 **[Compiling instructions (including how to set up your IDE)](https://github.com/plan-d-io/P1-dongle/wiki/Build:-compiling-instructions)**
 ### Using a pre-assembled unit  
-- COMING SOON  
-    _Absolutely no soldering or firmware flashing involved. Also: no fun involved_
+- I sell pre-assembled, pre-flashed alpha versions of the dongle on a case-by-case basis. Please contact me for more information. A regular sales channel will be opened soon.
 
 # Basic installation and usage
 How to connect the dongle to the P1 port and get the metering data to the local network or internet. Note that these instructions are mainly targetted towards the [recommended hardware](https://github.com/plan-d-io/P1-dongle/wiki/Build:-DIY-instructions#using-the-recommended-hardware).
