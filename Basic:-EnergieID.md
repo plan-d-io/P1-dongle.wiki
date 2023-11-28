@@ -7,7 +7,7 @@ The P1-dongle has native support for [EnergyID](https://www.energyid.eu/en/), an
 ## Enabling the EnergieID integration
 1. Open the EnergieID tab, check the `Use EnergieID' box
 2. Copy or write down the alphanumeric `Claim code`
-3. Make sure you have completed the other required configuration (at least WiFi credentials) and reboot the dongle by clicking the `Reboot` button
+3. Make sure you have completed the other required configuration steps (at least WiFi credentials) and reboot the dongle by clicking the `Reboot` button
 > The dongle will now reboot, connect to your WiFi and register itself with EnergieID
 4. Create your [free EnergyID account](https://identity.energyid.eu/account/register). After logging in, create a new 'record' by following the provided steps on their site.
 5. On your record, in the lower left corner, click on `Apps`. Look for the [Plan-D app](https://app.energyid.eu/integrations/plan-d).
@@ -24,4 +24,4 @@ If you want to remove the EnergyID integration, e.g. because you do not want to 
 2. Factory reset the dongle by pressing the reset button for more than 5 seconds. The dongle will now generate a new claim code which can be used to link to a new EnergieID account.
 
 ## For developers
-Interfacing with the EnergieID servers requires a provisioning key and a provisioning secret. These are included in the pre-compiled binaries, but not in the open-source files. If you want to roll your own firmware, please contact EnergieID to register as a developer.
+Interfacing with the EnergieID servers requires a provisioning key and a provisioning secret. These are included in the pre-compiled binaries, but not in the open-source code. If you want to roll your own firmware, please contact EnergieID to register as a developer.
