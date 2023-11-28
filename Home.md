@@ -1,8 +1,10 @@
-The P1 dongle is a open-source software and hardware project allowing anyone to connect the P1 dataport of their digital energy meter to their local network and/or the internet, giving them access to their real-time energy usage data. It is a DIY project, requiring different degrees of technical savviness depending on how you approach it.  
+The Plan-D P1 dongle is an open-source software and hardware project allowing anyone to connect the P1 dataport of their digital energy meter to their local network and/or the internet. The main goal of this project is to give everyone access to their real-time energy usage data in an inexpensive and open way, enabling them full control over their energy data and who they share it with.
 
 ![](images/P1dongles.jpg)
 
-The P1 dongle only forwards data received from the P1 port. The main use case of this project is as a companion device to a local [Home Assistant](https://www.home-assistant.io/) installation or to any service supporting MQTT (local or remote). 
+As an open-source project, it requires different degrees of technical savviness depending on how you approach it. On this wiki, you will find instructions to build and flash the dongle yourself, or you can register to buy pre-made plug-and-play dongles.
+
+About me
 
 # Build instructions
 This section contain the instructions on how to assemble the P1 dongle and load the firmware on it. There are different ways to approach this.  
