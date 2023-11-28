@@ -14,3 +14,14 @@ The P1-dongle has native support for [EnergyID](https://www.energyid.eu/en/), an
 6. Activate the app and add it to your record. Under `Code`, fill in the claim code of your dongle.
 > You have 24 hours to fulfill this step. Otherwise, the claim code will become invalid and you have to factory reset your dongle.
 7. After 1 to 20 minutes, the P1-dongle will start uploading data to your EnergyID record. The relevant sensors and data points get generated automatically.
+
+## Resetting the P1-dongle
+The P1-dongle uses a randomly generated, unique ID to authenticate with the EnergyID servers. If you factory reset the dongle (holding the reset button longer than 5 seconds), the dongle will generate a new ID. It will be disconnected from the EnergieID servers, and not be able to upload data unless you delete and re-add the Plan-D app in your EnergyID record.
+
+## Removing the EnergieID integration
+If you want to remove the EnergyID integration, e.g. because you do not want to use it anymore or if you are transferring the dongle to someone else, follow these steps:
+1. From your EnergieID record, go to `Apps`, find the `Plan-D app` and remove it. The dongle is now no longer linked to your account.
+2. Factory reset the dongle by pressing the reset button for more than 5 seconds. The dongle will now generate a new claim code which can be used to link to a new EnergieID account.
+
+## For developers
+Interfacing with the EnergieID servers requires a provisioning key and a provisioning secret. These are included in the pre-compiled binaries, but not in the open-source files. If you want to roll your own firmware, please contact EnergieID to register as a developer.
