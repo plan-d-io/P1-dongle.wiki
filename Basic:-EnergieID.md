@@ -20,7 +20,7 @@ The P1-dongle uses a randomly generated, unique ID to authenticate with the Ener
 
 ## Removing the EnergieID integration
 If you want to remove the EnergyID integration, e.g. because you do not want to use it anymore or if you are transferring the dongle to someone else, follow these steps:
-1. From your EnergieID record, go to `Apps`, find the `Plan-D app` and remove it. The dongle is now no longer linked to your account.
+1. From your EnergieID record, go to `Apps`, find the `Plan-D app` and deactivate it. The dongle is now no longer linked to your account.
 2. Factory reset the dongle by pressing the reset button for more than 5 seconds. The dongle will now generate a new claim code which can be used to link to a new EnergieID account.
 
 ## For developers
