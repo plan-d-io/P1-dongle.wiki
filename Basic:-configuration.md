@@ -1,6 +1,6 @@
 **Previous**: [Connecting the dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-connecting-the-P1-dongle)  
 
-##Basic settings
+## Basic settings
 
 Once the P1 port is [opened](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-preparing-the-digital-meter) and the P1-dongle is [connected](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-connecting-the-P1-dongle), its LED should start shining red (booting), changing to blue (access point mode) after some seconds.
 
