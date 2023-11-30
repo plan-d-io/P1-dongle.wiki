@@ -6,6 +6,7 @@ In order to use the P1 dongle with **Home Assistant**, you **must** configure th
 
 >Currently, it's not possible to configure a bespoke topic structure or payload formatting. Please see the [MQTT payload format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-MQTT-format) page for more information about the default topic structure and payload formatting used. 
 
+
 ![](images/mqtt-config.PNG)
 
 #### Use MQTT Client
