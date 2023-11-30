@@ -14,12 +14,12 @@ After connecting, the configuration webpage should open automatically. If this i
 
 ## Basic settings
 These settings are required to connect the dongle to your network.
-* **WiFi network** select your network
-* **WiFi network** fill in your network password
-* **User Email** Optional, currently not used
+* **WiFi network**: select your network
+* **WiFi network**: fill in your network password
+* **User Email**: optional, currently not used
 
 Press `Submit` to save the settings.
 
-You could now reboot the dongle, but we recommend to first configure additional services to get the most out of your dongle.
+You could now reboot the dongle to make it connect to your network, but we recommend to first configure additional services to get the most out of your dongle.
 
 **Next:** [MQTT configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-wifi-configuration)
