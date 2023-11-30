@@ -2,45 +2,11 @@
 ## Home Assistant
 Home Assistant is free and open-source software for home automation designed to be a central control system for smart home devices with a focus on local control and privacy. When enabled, the P1 dongle will register itself with your Home Assistant installation over MQTT.
 
-![](images/mqtt-config.PNG)
+![](images/home-assistant.PNG)
 
-#### Use MQTT Client
-When checked, the P1 dongle will push meter data to the configured MQTT broker.
-#### Broker hostname or IP address
-Set the hostname, IP address or URL of the MQTT broker. The following entries are allowed
-|**Type**|**Example**|**Info**|
-|---|---|---|
-|IP address|10.42.0.1|Local or remote IP address of broker|
-|hostname|homeserver|hostname of broker on **local** network|
-|mDNS hostname|homeserver.local|mDNS hostname of broker on **local** network|
-|URL|io.adafruit.com|URL of local or remote broker|
->When using a hostname, the P1 dongle will attempt a mDNS resolve to find the IP address of the broker on your local network. Depending on the settings of your router, this may or may not work. If not, use the IP address of your local broker.
-#### Broker port
-Set the port number of the MQTT broker. Standard values are
-|Port|Info|
-|---|---|
-|1883|Plaintext connections (for use on local network)|
-|8883|Encrypted TLS connections|
-#### Use TLS (SSL)
-When checked, the P1 dongle will use a secure, encrypted channel to the MQTT broker (MQTT over TLS).
->Make sure your broker accepts TLS connections, and that you have set the correct port. Otherwise, the P1 dongle will hang for some time while trying to negotiate the secure channel, and no data will ever be transferred.
+#### Use Home Assistant
+Activate the Home Assistant integration on the P1 dongle. When connected to the network, and if the MQTT broker on your Home Assistant host is running correctly, the dongle will register itself with your Home Assistant and it will be available on the Devices section.
+#### Home Assistant device name
+The name of the P1 dongle in your Home Assistant.
 
->TLS is **strongly** recommended when using a remote broker, but not recommended when using a local broker.
-#### Client ID (optional)
-The name the P1 dongle will use to identify itself with the MQTT broker. Defaults to the unique P1 dongle ID.
-#### Use MQTT auth (optional)
-When checked, the P1 dongle will authenticate itself to the MQTT broker with the credentials below.
-#### Client username (optional)
-Username to be used while authenticating (only used if MQTT auth is checked).
-#### Client password (optional)
-Password to be used while authenticating (only used if MQTT auth is checked).
-#### MQTT topic prefix
-The base topic the MQTT messages will arrive.
-#### Update interval
-Amount of seconds between MQTT updates.
-#### Payload format
-Select the format in which to send the MQTT data. We recommend setting `2 - Standard JSON`. Please see the [MQTT payload format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-MQTT-format) page for more information.
-
->In order to use Home Assistant, you must select format 1 or higher.
-
-**Next:** [Home Assistant configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-dongle-configuration)
+**Next:** [EnergieID](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-EnergieID)
