@@ -10,7 +10,7 @@ In order to use the P1 dongle with **Home Assistant**, you **must** configure th
 ![](images/mqtt-config.PNG)
 
 #### Use MQTT Client
-When checked, the P1 dongle will push every meter data update to the configured MQTT broker.
+When checked, the P1 dongle will push meter data to the configured MQTT broker.
 #### Broker hostname or IP address
 Set the hostname, IP address or URL of the MQTT broker. The following entries are allowed
 |**Type**|**Example**|**Info**|
