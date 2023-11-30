@@ -7,11 +7,9 @@ The dongle can now be configured through its web interface. Use a smartphone, ta
 >You might receive an error that this network has no internet connectivity, make sure your device still connects to this network.  
 >When using a smartphone, it's recommended to turn off the mobile connection. When using a laptop, make sure any network cable is unplugged.
 
-After connecting, the configuration webpage should open automatically. If this is not the case, open a browser and surf to `http://192.168.4.1` or `p1dongle.local`. 
+After connecting, the configuration webpage should open automatically. If this is not the case, open a browser and surf to `http://192.168.4.1` or `p1dongle.local`. This webpage allows you to view the status of the dongle, access real-time data from your digital meter, as well as configure all the settings required to get your dongle connected to the network.
 
-The splash page allows you to view the real-time data from your digital meter, as well as configure the state of the wifi connection, the connection to the cloud, the connection to the digital meter as the connected digital I/O.
-
-![p1cookie1.png](https://docs.cofybox.io/p1cookie1.png)
+![](webmin-main.PNG)
 
 By clicking on the `Configuration` button you can configure the dongle to connect to your home network and services. Note that the functionalities behind the other buttons has not been implemented yet. 
 
