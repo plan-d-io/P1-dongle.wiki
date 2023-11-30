@@ -9,7 +9,7 @@ The dongle can now be configured through its web interface. Use a smartphone, ta
 
 After connecting, the configuration webpage should open automatically. If this is not the case, open a browser and surf to `http://192.168.4.1` or `p1dongle.local`. This webpage allows you to view the status of the dongle, access real-time data from your digital meter, as well as configure all the settings required to get your dongle connected to the network.
 
-![](webmin-main.PNG)
+![](images/webmin-main.PNG)
 
 By clicking on the `Configuration` button you can configure the dongle to connect to your home network and services. Note that the functionalities behind the other buttons has not been implemented yet. 
 
