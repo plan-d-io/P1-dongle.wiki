@@ -30,3 +30,5 @@ If you want to remove the EnergieID integration, e.g. because you do not want to
 
 ## For developers
 Interfacing with the EnergieID servers requires a provisioning key and a provisioning secret. These are included in the pre-compiled binaries, but not in the open-source code. If you want to roll your own firmware, please contact EnergieID to register as a developer.
+
+**Next:** [Advanced settings](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-settings)
