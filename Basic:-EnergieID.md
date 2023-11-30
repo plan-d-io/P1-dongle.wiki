@@ -9,6 +9,9 @@ The P1-dongle has native support for [EnergyID](https://www.energyid.eu/en/), an
 ## Enabling the EnergieID integration
 1. Open the EnergieID tab, check the `Use EnergieID' box
 2. Copy or write down the alphanumeric `Claim code`
+
+![](images/eid-config.PNG)
+
 3. Make sure you have completed the other required configuration steps (at least WiFi credentials) and reboot the dongle by clicking the `Reboot` button
 > The dongle will now reboot, connect to your WiFi and register itself with EnergieID
 4. Create your [free EnergyID account](https://identity.energyid.eu/account/register). After logging in, create a new 'record' by following the provided steps on their site.
