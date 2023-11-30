@@ -4,7 +4,7 @@ MQTT is a lightweight protocol that transports small messages between devices. T
 
 In order to use the P1 dongle with **Home Assistant**, you **must** configure the MQTT settings. Be sure an MQTT broker (e.g. mosquitto) is running on your Home Assistant host. 
 
->Currently, it's not possible to configure a bespoke topic structure or payload formatting. Please see the *MQTT formatting* page for more information about the default topic structure and payload formatting used. 
+>Currently, it's not possible to configure a bespoke topic structure or payload formatting. Please see the [MQTT payload format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-MQTT-format) page for more information about the default topic structure and payload formatting used. 
 
 ![](images/mqtt-config.PNG)
 
@@ -19,7 +19,7 @@ Set the hostname, IP address or URL of the MQTT broker. The following entries ar
 |mDNS hostname|homeserver.local|mDNS hostname of broker on **local** network|
 |URL|io.adafruit.com|URL of local or remote broker|
 >When using a hostname, the P1 dongle will attempt a mDNS resolve to find the IP address of the broker on your local network. Depending on the settings of your router, this may or may not work. If not, use the IP address of your local broker.
-#### Broker hostname or IP address
+#### Broker port
 Set the port number of the MQTT broker. Standard values are
 |Port|Info|
 |---|---|
@@ -28,19 +28,23 @@ Set the port number of the MQTT broker. Standard values are
 #### Use TLS (SSL)
 When checked, the P1 dongle will use a secure, encrypted channel to the MQTT broker (MQTT over TLS).
 >Make sure your broker accepts TLS connections, and that you have set the correct port. Otherwise, the P1 dongle will hang for some time while trying to negotiate the secure channel, and no data will ever be transferred.
+
 >TLS is **strongly** recommended when using a remote broker, but not recommended when using a local broker.
 #### Client ID (optional)
 The name the P1 dongle will use to identify itself with the MQTT broker. Defaults to the unique P1 dongle ID.
 #### Use MQTT auth (optional)
-When checked, the P1 dongle will authenticate itself with the MQTT broker.
+When checked, the P1 dongle will authenticate itself to the MQTT broker with the credentials below.
 #### Client username (optional)
 Username to be used while authenticating (only used if MQTT auth is checked).
 #### Client password (optional)
 Password to be used while authenticating (only used if MQTT auth is checked).
-#### Use Home Assistant MQTT discovery
-When checked, the P1 dongle will perform a Home Assistant MQTT autodiscovery. This will automatically create a *Utility meter* card and associated sensors in the MQTT integration panel of Home Assistant, which you can then add to your dashboard. See the Home Assistant support page for more details.
-#### Send debug info (optional)
-When checked, the P1 dongle will periodically send debug information to the configured MQTT broker, and create a *Utility meter debug* card in Home Assistant. Useful when you want to troubleshoot the P1 dongle. See the Debug information page for more details.
+#### MQTT topic prefix
+The base topic the MQTT messages will arrive.
+#### Update interval
+Amount of seconds between MQTT updates.
+#### Payload format
+Select the format in which to send the MQTT data. We recommend setting `2 - Standard JSON`. Please see the [MQTT payload format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-MQTT-format) page for more information.
+In order to use Home Assistant, you must select format 1 or higher.
 
 ## EnergieID integration
 [EnergieID](https://www.energieid.be/) is a free and open service helping you to organise all your energy data in one place. The P1 dongle has native support for their platform, allowing you to follow up your energy data within the EnergieID website and Android or iOS app. Please see the *EnergieID integration* page for more details.
