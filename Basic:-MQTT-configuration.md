@@ -48,4 +48,4 @@ Select the format in which to send the MQTT data. We recommend setting `2 - Stan
 
 >In order to use Home Assistant, you must select format 1 or higher.
 
-**Next:** [Home Assistant configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-dongle-configuration)
+**Next:** [Home Assistant configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-Home-Assistant)
