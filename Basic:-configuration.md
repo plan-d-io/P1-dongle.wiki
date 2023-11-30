@@ -24,4 +24,4 @@ Press `Submit` to save the settings.
 
 You could now reboot the dongle to make it connect to your network, but we recommend to first configure additional services to get the most out of your dongle.
 
-**Next:** [MQTT configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-wifi-configuration)
+**Next:** [MQTT configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-MQTT-configuration)
