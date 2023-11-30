@@ -44,25 +44,7 @@ The base topic the MQTT messages will arrive.
 Amount of seconds between MQTT updates.
 #### Payload format
 Select the format in which to send the MQTT data. We recommend setting `2 - Standard JSON`. Please see the [MQTT payload format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-MQTT-format) page for more information.
-In order to use Home Assistant, you must select format 1 or higher.
 
-## EnergieID integration
-[EnergieID](https://www.energieid.be/) is a free and open service helping you to organise all your energy data in one place. The P1 dongle has native support for their platform, allowing you to follow up your energy data within the EnergieID website and Android or iOS app. Please see the *EnergieID integration* page for more details.
-#### Send metering data to EnergieID
-When checked, the P1 dongle will push every meter data update to EnergieID.
-#### Webhook URL
-The webhook URL of your EnergieID profile. Please see the *EnergieID integration* page for more details.
+>In order to use Home Assistant, you must select format 1 or higher.
 
-## General settings
-#### Throttle data push (sec)
-If set to a value *X* higher than 0, the P1 dongle will only send meter data updates every *X* seconds.
-If set to 0, the P1 dongle will push every meter data update as they arrive (default: every second).
-
-## Saving the configuration
-Save the configuration by clicking on the green `Submit query` button. A green info message indicating the settings have been saved should appear.
-
-Please note settings are only applied after a reboot. You can trigger a reboot by pressing the `Restart` button on the main page. 
-
-If you have configured the wifi and cloud settings, you should be good to go. The rest of the settings are optional.
-
-**Next:** [Dongle configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-dongle-configuration)
+**Next:** [Home Assistant configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-dongle-configuration)
