@@ -6,6 +6,8 @@ In order to use the P1 dongle with **Home Assistant**, you **must** configure th
 
 >Currently, it's not possible to configure a bespoke topic structure or payload formatting. Please see the *MQTT formatting* page for more information about the default topic structure and payload formatting used. 
 
+![](images/mqtt-config.PNG)
+
 #### Use MQTT Client
 When checked, the P1 dongle will push every meter data update to the configured MQTT broker.
 #### Broker hostname or IP address
