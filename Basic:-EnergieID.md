@@ -1,5 +1,7 @@
 **Previous:** [Dongle configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-dongle-configuration)  
 
+![eid.png](https://www.energyid.eu/nl)
+
 The P1-dongle has native support for [EnergyID](https://www.energyid.eu/en/), an open and cooperative platform allowing you to gather energy data from different devices and platforms (digital meter, solar inverter, home battery, ...) in one place and link it to the services of your choosing. Depending on your subscription, data can be stored from a daily interval up to 5 minutes resolution.
 
 > EnergyID is a [cooperative organisation with a social purpose](https://www.energyid.eu/en/about-us/), developing accessible and inclusive tools to help accelerate the energy transition. Please be sure to take a minute to read about their goals and, if possible, support them.
