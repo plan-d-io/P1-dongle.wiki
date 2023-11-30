@@ -1,4 +1,4 @@
-**Previous:** [Dongle configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-dongle-configuration)  
+**Previous:** [Home Assistant](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-Home-Assistant)  
 
 ![https://www.energyid.eu/nl](images/eid.png)
 
