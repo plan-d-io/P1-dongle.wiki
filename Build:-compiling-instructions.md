@@ -33,20 +33,7 @@ _This guide is aimed towards Windows users, but the instructions are general eno
   * [AsyncTCP](https://github.com/me-no-dev/AsyncTCP/archive/master.zip)
 * In the Arduino IDE, go to _Sketch_>_Include Library_>_Add .zip Library_ and select the libraries you’ve just downloaded
 * Install the [ESP32 LittleFS Filesystem Uploader](https://randomnerdtutorials.com/esp32-littlefs-arduino-ide/)
-* Change the ESP32 partition table
-> As of ESP32-arduino core 2.07, a coredump partition is reserved to store core crash debug dumps. This modifies the space available to the SPIFFS partition, making it incompatible with firmware developed on previous versions of the ESP core.
-  * Find the default `min_spiffs.csv` partition table. E.g. in standard Windows installs, this should be somewhere like `C:\Users\**YOURUSERNAME**\AppData\Local\Arduino15\packages\esp32\hardware\esp32\2.0.8\tools\partitions`
-  * Open the `min_spiffs.csv` file
-  * Remove the `coredump` line
-  * Edit the `spiffs` line so it ends with `0x30000,`. The file should look like this
-```
-# Name,   Type, SubType, Offset,  Size, Flags
-nvs,      data, nvs,     0x9000,  0x5000,
-otadata,  data, ota,     0xe000,  0x2000,
-app0,     app,  ota_0,   0x10000, 0x1E0000,
-app1,     app,  ota_1,   0x1F0000,0x1E0000,
-spiffs,   data, spiffs,  0x3D0000,0x30000,
-```
+
 ## Compiling the firmware
 * Restart the Arduino IDE
 * Open the `P1-dongle.ino` file in this repository
@@ -56,5 +43,19 @@ spiffs,   data, spiffs,  0x3D0000,0x30000,
 * Connect the dongle through USB
 * Go to _Tools_>_Port_ and select the COM port of your dongle
 * Compile and upload the firmware to the dongle
+> Depending on your installation, you might get compile errors due to missing libraries. Add them through the library manager of the Arduino IDE.
 * When upload has finished, go to _Tools_>_ESP32 Sketch Data Upload_
 * You can now open a serial monitor to view debug output. Don't forget to set the baud rate of serial monitor to 115200.
+
+## Compatibility with OTA updates
+As of ESP32-arduino core 2.07, a coredump partition is reserved to store core crash debug dumps. This modifies the space available to the SPIFFS partition, making it incompatible with firmware developed on previous versions of the ESP core, like this repository. This means that, if you compile the firmware yourself, it might crash when updating OTA with precompiled binaries released on this repository.
+
+If you selected the `Minimal SPIFFS` partition table (see above), a modified partition table (included in this repository) is used by the build process and compatibility with future OTA updates is assured. If you roll your own partition table, be sure it is formatted like below.
+```
+# Name,   Type, SubType, Offset,  Size, Flags
+nvs,      data, nvs,     0x9000,  0x5000,
+otadata,  data, ota,     0xe000,  0x2000,
+app0,     app,  ota_0,   0x10000, 0x1E0000,
+app1,     app,  ota_1,   0x1F0000,0x1E0000,
+spiffs,   data, spiffs,  0x3D0000,0x30000,
+```
