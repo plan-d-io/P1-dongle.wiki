@@ -3,10 +3,6 @@ _A provisional roadmap for future developments. The timeline is roughly the orde
 
 **PS: if anyone would be interested in developing a native Home Assistant integration, please drop me a line. This requires Python/webdev skills (beyond my embedded capabilities).**
 
-### Code rewrite/refactoring/documentation ![](https://img.shields.io/badge/Type-Improvement-brightgreen)  ![](https://img.shields.io/badge/Priority-High-brightgreen) ![](https://img.shields.io/badge/Status-In%20progress-brightgreen)
-
-Optimising and refactoring the code to improve collaboration with other developers. Updating the documentation.
-
 ### LoRa based long range dongle ![](https://img.shields.io/badge/Type-New%20development-orange) ![](https://img.shields.io/badge/Priority-Medium-yellowgreen) ![](https://img.shields.io/badge/Status-In%20progress-brightgreen)
 
 Version of the P1 dongle using the LoRa (Low power, long range) wireless protocol. Useful for digital meters in places without wifi coverage (e.g. cellar, outside, meter battery of appartment building, ...). See my [separate project](https://github.com/plan-d-io/P1-LoRa-receiver).
@@ -38,3 +34,7 @@ A one-click flow to integrate the dongle with the [EnergieID platform](https://e
 ### RESTful API for data access ![](https://img.shields.io/badge/Type-Feature-blue) ![](https://img.shields.io/badge/Priority-Low-orange) ![](https://img.shields.io/badge/Status-Done-brightgreen)
 
 Add RESTful API exposing all configured data points from the smart meter. Could be given higher priority for possible HA native integration.
+
+### Code rewrite/refactoring/documentation ![](https://img.shields.io/badge/Type-Improvement-brightgreen)  ![](https://img.shields.io/badge/Priority-High-brightgreen) ![](https://img.shields.io/badge/Status-Done-brightgreen)
+
+Optimising and refactoring the code to improve collaboration with other developers. Updating the documentation.
