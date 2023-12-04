@@ -41,6 +41,7 @@ For developers or advanced users
 - Configuration API
 - Metering data API
 - [MQTT format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-MQTT-format)
+- Syslog
 - [Using the P1 dongle together with another dongle](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles)
 
 ### Project sponsors
