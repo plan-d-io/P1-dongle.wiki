@@ -1,7 +1,7 @@
 The P1 dongle has a built-in LED, which also functions as a button (see: resetting the dongle). The LED allows basic user feedback depending on its colour and behaviour.
 
 |**Colour**|**Pattern**|**Pattern name**|**Info**|
-|---|---|---|
+|---|---|---|---|
 |Red|ON|Steady on|Dongle is booting or updating|
 |Blue|ON|Steady on|Dongle is in access point mode and connected to the digital meter|
 |Blue|ON ON OFF|Blink blink pause|Dongle could not connect to wifi and is back in access point mode|
