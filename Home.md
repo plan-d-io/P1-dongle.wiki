@@ -29,12 +29,11 @@ _The design files of the P1-dongle are provided open source_
 How to connect the dongle to the P1 port and get the metering data to the local network or internet.
 - [Preparing your digital meter (READ FIRST)](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-preparing-the-digital-meter)
 - [Connecting the dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-connecting-the-P1-dongle)
-- [Basic configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-configuration)  
-    * [Wifi configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-wifi-configuration)
-    * [Cloud configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-cloud-configuration)
-    * [(Optional) Dongle configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-dongle-configuration)
-    * [(Optional) Digital meter configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-digital-meter-configuration)
-    * [(Optional) External IO](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-external-io-configuration)
+- [Basic configuration](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-configuration)
+- [MQTT](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-MQTT-configuration)
+- [Home Assistant](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-Home-Assistant)
+- [EnergieID](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-EnergieID)
+- [Advanced settings](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-settings)
 - [LED signals](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-LED-signals)
 - [Rebooting/resetting the P1 dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-resetting-the-P1-dongle)
 # Advanced
