@@ -42,4 +42,8 @@ The preferred way of setting configuration variables is with a JSON formatted st
 
 `{"MQTT_TLS":false,"MQTT_PORT":1883,"MQTT_PASS":"password","EMAIL":"test@example.org"}'`
 
-Optionally, you can also `PUT` a plain ASCII string, with `\n` as delimiters between variables.
+#### GET
+You can also pass configuration variables as arguments of a `GET` to the config endpoint.
+
+**Example GET URL**:
+<dongle-ip>/config?MQTT_TLS=false&MQTT_PORT=1883&EMAIL=test@example.org
