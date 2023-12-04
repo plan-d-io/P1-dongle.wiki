@@ -23,4 +23,4 @@ Press and hold, release after 2 seconds. This will reset the wifi settings. Afte
 Press and hold, release after 5 seconds. This will reset the dongle back to factory settings, erasing any personal information on the device. 
 Warning: this will also disassociate the dongle with your EnergieID account (if configured).
 
-**Back home:** [LED signals](https://github.com/plan-d-io/P1-dongle/wiki)  
+**[Back home](https://github.com/plan-d-io/P1-dongle/wiki)**
