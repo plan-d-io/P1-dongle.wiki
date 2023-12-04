@@ -1,3 +1,5 @@
+**Previous:** [LED signals](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-LED-signals)  
+
 If the P1 dongle is not behaving like it should be, you can either _reboot_ or _reset_ it.
 
 ## Reboot
@@ -20,3 +22,5 @@ Press and hold, release after 2 seconds. This will reset the wifi settings. Afte
 ### Factory reset
 Press and hold, release after 5 seconds. This will reset the dongle back to factory settings, erasing any personal information on the device. 
 Warning: this will also disassociate the dongle with your EnergieID account (if configured).
+
+**Back home:** [LED signals](https://github.com/plan-d-io/P1-dongle/wiki)  
