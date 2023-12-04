@@ -12,10 +12,6 @@ The P1 dongle has a built-in LED, which also functions as a button (see: resetti
 |Green|ON ON OFF OFF|Slow blink|Dongle connected to wifi, digital meter not detected|
 |Green|ON OFF ON OFF|Fast blink|Dongle connected to wifi, critical error|
 
-Possible errors when connected to the wifi network are:
-- Digital meter not detected or not supported
-- Could not connect to the configured MQTT broker or cloud service
-
 When accessing the main portal page of the P1 dongle, the error states are displayed on top.
 
 *Did you [activate the P1 port](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-preparing-the-digital-meter)?
