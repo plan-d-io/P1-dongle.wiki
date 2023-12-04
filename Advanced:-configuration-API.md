@@ -46,4 +46,16 @@ The preferred way of setting configuration variables is with a JSON formatted st
 You can also pass configuration variables as arguments of a `GET` to the config endpoint.
 
 **Example GET URL**:
-<dongle-ip>/config?MQTT_TLS=false&MQTT_PORT=1883&EMAIL=test@example.org
+
+`<dongle-ip>/config?MQTT_TLS=false&MQTT_PASS=password&MQTT_PORT=1883&EMAIL=test@example.org`
+
+> We do not recommend setting config variables over a GET as the values are visible in the URL
+
+## MQTT API
+When MQTT is enabled, the dongle pushes its configuration to the `<mqtt-prefix>/sys/config` topic. By subscribing this topic, you can view the current configuration of the dongle.
+
+> The `<mqtt-prefix>` defaults to `data/devices/utility_meter`
+
+> By default, the dongle only sends a small subset of the configuration to avoid problems with brokers with a small payload size limit
+
+The dongle also subscribes to the `<mqtt-prefix>/set/config` topic. You can post the same JSON-formatted strings to this topic as in the HTTP PUT example. The dongle will parse them in the same way and update its configuration.
