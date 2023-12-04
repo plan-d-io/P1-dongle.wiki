@@ -38,9 +38,11 @@ How to connect the dongle to the P1 port and get the metering data to the local 
 - [Rebooting/resetting the P1 dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-resetting-the-P1-dongle)
 # Advanced
 Topics not covered above
-- [Using the P1 dongle together with another dongle](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles)
-- Home Assistant integration
+- Configuration and data API
+-- HTTP
+-- MQTT
 - [MQTT format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-MQTT-format)
+- [Using the P1 dongle together with another dongle](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles)
 
 ### Project sponsors
 **Elia Innovation**
