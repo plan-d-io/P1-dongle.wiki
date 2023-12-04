@@ -58,4 +58,4 @@ When MQTT is enabled, the dongle pushes its configuration to the `<mqtt-prefix>/
 
 > By default, the dongle only sends a small subset of the configuration to avoid problems with brokers with a small payload size limit
 
-The dongle also subscribes to the `<mqtt-prefix>/set/config` topic. You can post the same JSON-formatted strings to this topic as in the HTTP PUT example. The dongle will parse them in the same way and update its configuration.
+The dongle also subscribes to the `<mqtt-prefix>/set/config` topic. You can post the same JSON-formatted strings to this topic as in the HTTP PUT example. The dongle will parse it in the same way and update its configuration.
