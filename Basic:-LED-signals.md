@@ -1,3 +1,5 @@
+**Previous:** [Advanced settings](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-settings)
+
 The P1 dongle has a built-in LED, which also functions as a button (see: resetting the dongle). The LED allows basic user feedback depending on its colour and behaviour.
 
 |**Colour**|**Pattern**|**Pattern name**|**Info**|
@@ -15,3 +17,5 @@ The P1 dongle has a built-in LED, which also functions as a button (see: resetti
 When accessing the main portal page of the P1 dongle, the error states are displayed on top.
 
 *Did you [activate the P1 port](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-preparing-the-digital-meter)?
+
+**Next:** [Rebooting/resetting the dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-resetting-the-P1-dongle)
