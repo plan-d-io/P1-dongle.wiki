@@ -7,7 +7,7 @@ The P1-dongle keeps an internal syslog. This can be helpful for debugging purpos
 
 `/syslog` displays the current running syslog, `syslog0` contains an older, archived syslog.
 
-** Example syslog **
+**Example syslog**
 ```
 INFO: Boot #260, 1, 0
 INFO: Last reset reason (hardware): POWERON_RESET, 1, 1
