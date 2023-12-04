@@ -37,7 +37,7 @@ How to connect the dongle to the P1 port and get the metering data to the local 
 - [LED signals](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-LED-signals)
 - [Rebooting/resetting the P1 dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-resetting-the-P1-dongle)
 # Advanced
-Topics not covered above
+For developers or advanced users
 - Configuration API
 - Metering data API
 - [MQTT format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-MQTT-format)
