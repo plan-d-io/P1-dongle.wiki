@@ -1,4 +1,4 @@
-The P1-dongle has a REStful API to access the most recent received data from the P1 port. 
+The P1-dongle has a REStful API to access the most recent received data from the P1 port. This API can be accessed over HTTP or MQTT.
 
 ## HTTP API
 **Endpoint** `<dongle ip>/data`
