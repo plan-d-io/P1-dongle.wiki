@@ -44,7 +44,10 @@ For developers or advanced users
 - [Syslog](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-syslog)
 - [Using the P1 dongle together with another dongle](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-multiple-dongles)
 
-### Project sponsors
+# Development
+- [Development roadmap](https://github.com/plan-d-io/P1-dongle/wiki/Development:-roadmap)
+
+# Project sponsors
 **Elia Innovation**
 
 ![](https://raw.githubusercontent.com/wiki/plan-d-io/P1-dongle/images/eliagroup.png)
