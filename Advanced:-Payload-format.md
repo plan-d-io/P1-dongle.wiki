@@ -41,7 +41,7 @@ A description of the JSON fields is shown below. Some fields are COFY-applicatio
 |**`timestamp`**|Timestamp of the measurement|N|
 |`sensorId`|COFY-specific|Y|
 
-#### Timestamps
+## Timestamps
 Every P1 data telegram contains a timestamp of the internal meter clock of when the telegram was transmitted. By default, the P1-dongle uses this internal timestamp for the `timestamp` field in the MQTT payload.  
 
 In some cases however, the P1 data telegram contains _timestamped measurement values_. These are measurement values followed by a timestamp that can be different from the internal meter time. If the measurement is timestamped, the P1-dongle will use this timestamp for the `timestamp` field.  
