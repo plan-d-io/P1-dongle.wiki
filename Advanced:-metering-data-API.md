@@ -2,9 +2,10 @@ The P1-dongle has a REStful API to access the most recent received data from the
 
 ## HTTP API
 **Endpoint** `<dongle ip>/data`
+
 **Supported methods** GET, 
 
-### Viewing the data
+### Viewing all data
 A `GET` to the config endpoint returns all configured meter readings present in the meter telegram.
 
 **Example output:**
@@ -32,3 +33,7 @@ A `GET` to the config endpoint returns all configured meter readings present in 
     }
 ]
 ```
+For more information about the formatting, please see the [payload format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-Payload-format) page.
+
+### Viewing limited data
+A `GET` to the `<dongle ip>/data?basic` endpoint returns the most important meter readings present in the meter telegram.
