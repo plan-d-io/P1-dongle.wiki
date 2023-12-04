@@ -48,7 +48,7 @@ In some cases however, the P1 data telegram contains _timestamped measurement va
 
 Measurement values are timestamped if they originate from other meters, e.g. the natural gas meter or water meter. In that case the digital meter acts only as a gateway. Because these external meters are battery powered, they only send new readings every now and then (e.g. the Fluvius natural gas meter updates every 15 minutes). The P1 data telegram contains the value last received by the digital meter, together with the timestamp it was received on.
 
-#### Usage with manual Home Assistant MQTT sensors
+### Usage with manual Home Assistant MQTT sensors
 If you do not wish to use the Home Assistant autodiscovery feature but in stead rely on manually configured MQTT sensors, you can extract the measurement value by using the `"{{ value_json.value }}"` [template](https://www.home-assistant.io/docs/configuration/templating/) in your config file.
 
 Example:
@@ -60,6 +60,3 @@ sensor:
     name: "Utility meter total active power"
     value_template: "{{ value_json.value }}"
 ```
-
-## Last will
-On first connection with the MQTT broker, the P1-dongle will post `online` to the MQTT topic `data/devices/utility_meter`. If the connection is lost, this will change to `offline`. This can be used to keep track of the connection between the P1-dongle and the MQTT broker.
