@@ -4,8 +4,6 @@ The Plan-D P1 dongle is an open-source software and hardware project allowing an
 
 As an open-source project, it requires different degrees of technical savviness depending on how you approach it. On this wiki, you will find instructions to build and flash the dongle yourself, or you can register to buy pre-made plug-and-play dongles.
 
-About me
-
 # Build instructions
 This section contain the instructions on how to assemble the P1 dongle and load the firmware on it. There are different ways to approach this.  
 ### Do It Yourself
@@ -37,7 +35,7 @@ How to connect the dongle to the P1 port and get the metering data to the local 
 - [LED signals](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-LED-signals)
 - [Rebooting/resetting the P1 dongle](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-resetting-the-P1-dongle)
 # Advanced
-For developers or advanced users
+For developers or advanced users.
 - [Configuration API](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-configuration-API)
 - [Metering data API](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-metering-data-API)
 - [Payload format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-Payload-format)
