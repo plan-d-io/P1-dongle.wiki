@@ -2,6 +2,7 @@ The P1-dongle has a REStful API to view and set the configuration. This API can 
 
 ## HTTP API
 **Endpoint** `<dongle ip>/config`
+
 **Supported methods** GET, POST
 
 ### Viewing the configuration
