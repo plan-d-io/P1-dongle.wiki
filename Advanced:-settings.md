@@ -12,3 +12,5 @@ You can also enable the complete P1 meter telegram to be pushed over MQTT. Be su
 Subscribe to firmware updates from different release channels. Currently, two channels are supported:
 * **main**: the default release channel for stable firmware updates
 * **develop**: the release channel for the latest but potentially unstable firmware updates
+
+**Next:** [LED signals](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-LED-signals)  
