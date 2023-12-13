@@ -13,4 +13,7 @@ Subscribe to firmware updates from different release channels. Currently, two ch
 * **main**: the default release channel for stable firmware updates
 * **develop**: the release channel for the latest but potentially unstable firmware updates
 
-**Next:** [LED signals](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-LED-signals)  
+**Next:** [LED signals](https://github.com/plan-d-io/P1-dongle/wiki/Basic:-LED-signals)
+
+## Update TLS bundle
+Tick this box if your dongle has been unable to contact secure remote hosts (MQTT, EnergieID, update repository) even after multiple manual reboots. This might be a sign the TLS certificate bundle, used to authenticate with secure TLS/HTTPS servers, is outdated or corrupt. The dongle will reboot in recovery mode, download a new TLS bundle, then reboot again back into normal operation.
