@@ -44,7 +44,7 @@ The base topic the MQTT messages will arrive.
 #### Update interval
 Amount of seconds between MQTT updates.
 #### Payload format
-Select the format in which to send the MQTT data. We recommend setting `2 - Standard JSON`. Please see the [MQTT payload format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-MQTT-format) page for more information.
+Select the format in which to send the MQTT data. We recommend setting `2 - Standard JSON`. Please see the [MQTT payload format](https://github.com/plan-d-io/P1-dongle/wiki/Advanced:-Payload-format) page for more information.
 
 >In order to use Home Assistant, you must select format 1 or higher.
 
