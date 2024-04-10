@@ -4,19 +4,36 @@ The P1-dongle is mainly meant as a P1-telegram-to-mqtt forwarder. Each measureme
 ### 0 - Value only
 **Non-JSON** payload. Just the numeric value of each meter reading.
 
+Example of the `active power consumption` measurement (which is sent to `data/devices/utility_meter/active_power_consumption`):
+```
+1.54
+```
 > This type of payload is incompatible with the native Home Assistant integration.
 
 ### 1 - Basic JSON (value, unit)
 Measurement values are sent as JSON encoded payload containing both the value of the measurement and the unit as extracted from the meter telegram.
+```
+{  
+	"unit": "kW",  
+	"value": 1.54
+}
+```
 
 ### 2 - Standard JSON (value, unit, timestamp)
 Measurement values are sent as JSON encoded payload containing the value of the measurement, the unit and the timestamp of measurement as extracted from the meter telegram.
 
+```
+{  
+	"unit": "kW",  
+	"value": 1.54,  
+	"timestamp": 1294569020
+}
+```
 
 ### 3 - COFY JSON (as above, including metadata)
 Measurement values are sent as JSON encoded MQTT payloads. The MQTT topic payload format is in the Community Flexbility (COFY) format developed for the [COFY-box](https://www.cofybox.io/en/), roughly equivalent to the [EnergieID webhook API](https://api.energyid.eu/docs.html). The COFY payload format is meant to be entirely self-contained, meaning the type of measurement can be inferred entirely from the payload without having to know the MQTT topic where the payload was delivered to. This is useful in cases where the MQTT messages are forwarded over other channels, e.g. an HTTP API.
 
-Example of the `active power consumption` measurement (which is sent to `data/devices/utility_meter/active_power_consumption`):
+
 ```
 {  
 	"entity": "utility_meter",  
