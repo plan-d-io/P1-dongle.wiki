@@ -35,7 +35,16 @@ The firmware loading is now complete. You can close the ESP32 download tool. If 
 ### Using esptool (Windows, Mac, Linux)
 [esptool](https://github.com/espressif/esptool) is a Python-based, open-source, platform-independent utility to communicate with the ROM bootloader in Espressif chips. It requires your system to have Python installed, and some command line experience. Please use [their instructions](https://docs.espressif.com/projects/esptool/en/latest/esp32/) on how to get it up and running.
 
-> Note: you need Python 3 installed on your system to use esptool
+> Check if Python is installed by running `python --version` or `python3 --version` in a terminal or command prompt. If you get an error, you need to install Python from [python.org](https://www.python.org/downloads/).
+
+To install esptool, run the following command in your terminal or command prompt:
+```bash
+pip install esptool
+```
+or
+```bash
+pip3 install esptool
+```
 
 Flashing with esptool requires the same file as above. Open a terminal or command prompt and navigate to the location where you stored the binary file. Then, use the following commands (change the serial port and binary name):
 ```
