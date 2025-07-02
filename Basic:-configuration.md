@@ -17,7 +17,7 @@ After connecting, the configuration webpage should open automatically. If this i
 ## Basic settings
 These settings are required to connect the dongle to your network.
 * **WiFi network**: select your network
-* **WiFi network**: fill in your network password
+* **WiFi password**: fill in your network password
 * **User Email**: optional, currently not used
 
 Press `Submit` to save the settings.
